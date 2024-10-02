@@ -1,6 +1,6 @@
 <br id="inicio">
 
-<h1 align="center">Documentação de Devops / Entrega Contínua - SETH</h1>
+<h1 align="center">Documentação de CI / Entrega Contínua - SETH</h1>
 
 <p align="center">
      <a href="#Ferramentas">Ferramentas</a> •
@@ -14,9 +14,11 @@
 
 
 # 👋Olá! Seja bem-vindo à nossa documentação de Devops
-<h2>O que é Devops?</h2>
+<h2>O que é CI/Entrega contínua?</h2>
 
-<h4>DevOps é uma abordagem que combina desenvolvimento (Dev) e operações (Ops) para melhorar a colaboração e a eficiência no ciclo de vida do software. O objetivo do DevOps é integrar equipes de desenvolvimento e operações, promovendo uma cultura de automação, monitoramento e feedback contínuo. Isso resulta em lançamentos mais rápidos, maior qualidade de software e um melhor alinhamento com as necessidades do negócio.</h4>
+<h4>A CI, ou Integração Contínua, é uma prática de desenvolvimento de software onde os desenvolvedores integram seu código em um repositório compartilhado várias vezes ao dia. Cada integração é verificada automaticamente por meio de testes, permitindo que problemas sejam detectados e corrigidos rapidamente.</h4>
+
+<h4>A entrega contínua, por sua vez, é uma extensão da CI que garante que o software esteja sempre pronto para ser implantado em produção. Isso significa que, após a integração, o código passa por um pipeline automatizado que inclui testes adicionais e validações, permitindo que novas versões sejam liberadas de forma rápida e confiável.</h4>
 
 <span id="Ferramentas">
 

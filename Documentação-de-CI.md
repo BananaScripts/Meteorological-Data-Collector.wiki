@@ -13,7 +13,6 @@
 </p>
 
 
-# 👋Olá! Seja bem-vindo à nossa documentação de Devops
 <h2>O que é CI/Entrega contínua?</h2>
 
 <h4>A CI, ou Integração Contínua, é uma prática de desenvolvimento de software onde os desenvolvedores integram seu código em um repositório compartilhado várias vezes ao dia. Cada integração é verificada automaticamente por meio de testes, permitindo que problemas sejam detectados e corrigidos rapidamente.</h4>

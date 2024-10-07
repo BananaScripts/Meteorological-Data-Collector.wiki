@@ -24,4 +24,4 @@
 
 ## Burndown:
 
-<img src="..//Docs/Images/BurndownSprint1.png" width="1000"/>
+<img src="https://github.com/BananaScripts/Meteorological-Data-Collector/blob/main/Docs/Images/BurndownSprint1.png?raw=true" width="1000"/>

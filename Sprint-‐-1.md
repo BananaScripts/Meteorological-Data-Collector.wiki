@@ -23,3 +23,5 @@
 ## Entrega da sprint:
 
 ## Burndown:
+
+<img src="./Docs/Images/BurndownSprint1.png" width="1000"/>

@@ -50,7 +50,7 @@ A arquitetura do sistema é dividida em três camadas principais: Backend, Siste
 
 1. As Estações Meteorológicas coletam dados através de seus sensores.
 2. Os dados são enviados via requisição HTTP POST para o Coletor de Dados no Backend.
-3. O Backend realiza a 1ª Etapa de Tratamento de Dados e armazena no Banco de Dados Raw/Relacional.
+3. O Backend realiza a 1ª Etapa de Tratamento de Dados e armazena no Banco de Dados Não Relacional.
 4. O Sistema de Inventário gerencia as estações e parâmetros.
 5. A 2ª Etapa de Tratamento de Dados realiza o enriquecimento e correlações dos dados.
 6. O Frontend acessa os dados processados para exibição em dashboards e relatórios.

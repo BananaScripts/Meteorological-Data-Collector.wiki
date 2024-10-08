@@ -15,62 +15,80 @@ Coletar, processar e apresentar dados meteorológicos de forma eficiente e educa
 - Alunos do ensino médio
 - Público em geral
 
-## 2. Arquitetura do Sistema
+# 2. Arquitetura do Sistema
 
 A arquitetura do sistema é dividida em três camadas principais: Backend, Sistema de Inventário e Frontend. Cada camada tem componentes específicos que trabalham em conjunto para fornecer a funcionalidade completa do sistema.
 
-### 2.1 Componentes Principais
+![image](https://github.com/user-attachments/assets/3e76fa51-dda7-4f4b-ba2e-2764854f9b23)
+
+## 2.1 Componentes Principais
 
 ### Backend
 
-- Estações Meteorológicas: Dispositivos de hardware que coletam dados meteorológicos.
-- Datalogger: Componente responsável por registrar e transmitir os dados coletados pelas estações.
-- Tratamento de Dados: Inclui a coleta de dados e o tratamento inicial das informações recebidas.
-- Banco de Dados Não Relacional: Armazena os dados brutos coletados.
-- Banco de Dados Relacional: Recebe os dados coletados e tratados do Banco de Dados Não Relacional
+- Estações Meteorológicas: Dispositivos de hardware que coletam dados meteorológicos, equipados com DATALOGGER para registro e transmissão de dados.
+- Coletor de Dados (Servidor HTTP): Recebe os dados das estações via requisições HTTP POST.
+- 1ª Etapa de Tratamento de Dados: Inclui a coleta de dados e o tratamento inicial das informações recebidas.
+- Banco de Dados Raw/Relacional: Armazena os dados brutos coletados.
+
+### Sistema de Inventário
+
+- Gerenciamento de Sistema: Controla aspectos gerais do sistema.
+- Gerenciamento de Estações e Parâmetros: Gerencia as estações meteorológicas e seus parâmetros de coleta.
+
+### 2ª Etapa de Tratamento de Dados e Enriquecimento de Dados
+
+- Enriquecimento de Dados: Processa e enriquece os dados coletados.
+- Correlações/Dados/Parâmetros: Analisa correlações entre diferentes dados e parâmetros.
 
 ### Frontend
 
-- Funcionalidades Administrativas: Interface para gerenciamento do sistema.
+- Funcionalidades Administrativas: Interface para gerenciamento do sistema (Cargo Administrador).
 - Dashboards e Gráficos Interativos: Visualização dos dados coletados e processados.
-- Geração de Dashboards e Gráficos: Criação de relatórios visuais.
+- Geração de Dashboards e Gráficos: Criação de relatórios visuais (Cargo Visualizador).
 
-### 2.2 Tecnologias Utilizadas
+## 2.2 Fluxo de Dados
 
-O sistema utiliza as seguintes tecnologias:
+1. As Estações Meteorológicas coletam dados através de seus sensores.
+2. Os dados são enviados via requisição HTTP POST para o Coletor de Dados no Backend.
+3. O Backend realiza a 1ª Etapa de Tratamento de Dados e armazena no Banco de Dados Raw/Relacional.
+4. O Sistema de Inventário gerencia as estações e parâmetros.
+5. A 2ª Etapa de Tratamento de Dados realiza o enriquecimento e correlações dos dados.
+6. O Frontend acessa os dados processados para exibição em dashboards e relatórios.
+
+## 2.3 Tecnologias Utilizadas
 
 - Backend: Typescript e Node.js
 - Frontend: React e Typescript
-- Banco de Dados: MySQL e MongoDB
+- Banco de Dados: MySQL (Relacional) e MongoDB (Raw)
 - IoT: Conceitos aplicados na coleta e transmissão de dados das estações meteorológicas
 
-## 3. Funcionalidades
+# 3. Funcionalidades
 
-### 3.1 Coleta de Dados
+## 3.1 Coleta de Dados
 
 - Desenvolvimento de datalogger para estação meteorológica
 - Montagem de estações meteorológicas
 - Coleta periódica de dados (direção e velocidade do vento, índice pluviométrico, umidade, temperatura e pressão)
 
-### 3.2 Processamento e Armazenamento
+## 3.2 Processamento e Armazenamento
 
 - Recepção dos dados das estações meteorológicas
 - Tratamento e armazenamento dos dados recebidos
 
-### 3.3 Visualização e Análise
+## 3.3 Visualização e Análise
 
 - Dashboards para visualização dos parâmetros meteorológicos
 - Geração de alertas
 - Mínimo de 3 relatórios
 
-### 3.4 Gerenciamento
+## 3.4 Gerenciamento
 
 - Cadastro das estações, parâmetros, alertas e usuários
 - Controle de acesso (perfil administrador, perfil usuário visualizador)
 
-### 3.5 Educacional
+## 3.5 Educacional
 
-- Explicação para alunos sobre o significado de cada parâmetro meteorológico
+- Tutorial para alunos sobre o significado de cada parâmetro meteorológico
 - Demonstração de conceitos matemáticos envolvidos nos cálculos dos parâmetros
 
 ## 4. Uso do Sistema

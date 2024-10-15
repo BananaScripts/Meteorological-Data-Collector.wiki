@@ -23,6 +23,7 @@
 
 ## Entregas:
 <img src="https://github.com/BananaScripts/Meteorological-Data-Collector/blob/main/Docs/entrega1.gif?raw=true">
+
 ## Burndown da sprint:
 
 <img src="https://github.com/BananaScripts/Meteorological-Data-Collector/blob/main/Docs/Images/BurndownSprint1.png?raw=true" width="1000"/>

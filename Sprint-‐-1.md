@@ -22,7 +22,6 @@
 | 16     | Desenvolver a arquitetura do projeto, englobando a estrutura geral do sistema.                             | 1          | Alta            | Alta           |
 
 ## Entregas:
-<img src="https://github.com/BananaScripts/Meteorological-Data-Collector/blob/main/Docs/entrega1.gif?raw=true">
 
 ## Burndown da sprint:
 

@@ -1,11 +1,19 @@
 <h1 align="center">Documentação de desenvolvimento</h1>
 
 <p align="center">
+     <a href="#metodologia">Metodologia</a> •
      <a href="#padroes">Padrões</a> •
      <a href="#branches">Branches</a> •
+     <a href="#rotas">Documentação das rotas</a> •
      <a href="#entregas">Entregas</a> •
      <a href="#backlog">Backlog</a> •
 </p>
+
+<span id="metodologia">
+
+<h2>Metodologia Scrum</h2>
+
+<h4>O Scrum é uma estrutura ágil para gerenciamento e desenvolvimento de produtos complexos. Ele é amplamente utilizado no desenvolvimento de software, mas pode ser aplicado em uma variedade de projetos que exijam adaptabilidade, colaboração e entrega incremental de valor. O Scrum é centrado em pessoas e na forma como elas trabalham juntas para atingir objetivos comuns, promovendo transparência, inspeção e adaptação contínua durante o processo.</h4>
 
 <span id="padroes">
 
@@ -40,7 +48,11 @@ Main| _Branch_ com uma versão estável do produto. |
 Development | _Branch_ com uma versão instável do produto, é a _branch_ base para desenvolver novas _features_. | 
 Task Branch | _Branch_ para desenvolvimento de _tasks_, originária da _branch_ _development_. |
 
+<span id="rotas">
 
+<h2> 🔀 Rotas: </h2>
+
+<a href=""> Documentação de rotas no swagger </a>
 
 <span id="entregas">
 

@@ -5,7 +5,6 @@
 <p align="center">
      <a href="#Ferramentas">Ferramentas</a> •
      <a href="#Branches">Estrutura das branches</a> •
-     <a href="#Rotas">Documentação das rotas</a> •
      <a href="#Testes">Testes Unitários</a> • 
      <a href="#CI">Continuous Integration</a> •
      <a href="#QA">Garantia de Qualidade </a> •
@@ -56,11 +55,6 @@ Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/si
 
 <h3>Padrão da descrição do <i>pull request</i>: </h3>
 <p>Os padrões definidos para as descrições dos pull requests são simples, basta comentar close ou fix e o número da task, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18</p>
-
-
-<span id="Rotas">
-
-<h2>Documentação das rotas:</h2>
 
 <span id="Testes">
 

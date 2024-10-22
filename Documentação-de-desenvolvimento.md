@@ -52,7 +52,7 @@ Task Branch | _Branch_ para desenvolvimento de _tasks_, originária da _branch_ 
 
 <h2> 🔀 Rotas: </h2>
 
-<a href=""> Documentação de rotas no swagger </a>
+<a href="https://app.swaggerhub.com/apis-docs/KAUERIKI/Seth/1.0.0"> Documentação de rotas no swagger </a>
 
 <span id="entregas">
 

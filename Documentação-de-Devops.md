@@ -21,14 +21,6 @@ Deploy | Nome da ferramenta | Descrição da ferramenta |
 
 <span id="Branches">
 
-<h2>🗂 Branches:</h2>
-
-Branch | Descrição |
--------------------------|---------------------------|
-Main| _Branch_ com uma versão estável do produto. | 
-Development | _Branch_ com uma versão instável do produto, é a _branch_ base para desenvolver novas _features_. | 
-Task Branch | _Branch_ para desenvolvimento de _tasks_, originária da _branch_ _development_. |
-
 <span id="Testes">
 
 <h2>✅Testes:</h2>

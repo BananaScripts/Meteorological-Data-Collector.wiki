@@ -52,9 +52,7 @@ Sprint ID | Data | Status | Relatório |
 
 <span id="backlog">
 
-## Backlog
-
-### Requisitos
+## Requisitos
 
 | **ID** | **Requisitos Funcionais**                                                           | **Prioridade** |
 |--------|-------------------------------------------------------------------------------------|----------------|

@@ -4,11 +4,11 @@
 
 <p>O Sistema de Coleta de Dados de Estações Meteorológicas é uma solução desenvolvida para a Tecsus, visando expandir seu portfólio para o monitoramento ambiental. O sistema consiste em estações meteorológicas de baixo custo, um servidor para recepção e processamento de dados, e um portal web para visualização e análise dos dados coletados.</p>
 
-### 1.1 Objetivo
+<p> 1.1 Objetivo:</p>
 
 <p>Coletar, processar e apresentar dados meteorológicos de forma eficiente e educativa, proporcionando uma ferramenta para monitoramento ambiental e aprendizagem baseada em problemas para alunos do ensino médio.</p>
 
-### 1.2 Público-alvo
+<p> 1.2 Público-alvo</p>
 
 
 <p>- Administradores do sistema</p>
@@ -16,7 +16,7 @@
 <p>- Alunos do ensino médio</p>
 <p>- Público em geral</p>
 
-# 2. Arquitetura do Sistema
+## 2. Arquitetura do Sistema
 
 <p>A arquitetura do sistema é dividida em três camadas principais: Backend, Sistema de Inventário e Frontend. Cada camada tem componentes específicos que trabalham em conjunto para fornecer a funcionalidade completa do sistema.</p>
 
@@ -24,30 +24,30 @@
 
 ## 2.1 Componentes Principais
 
-### Backend
+<p> Backend
 
 <p>- Estações Meteorológicas: Dispositivos de hardware que coletam dados meteorológicos, equipados com DATALOGGER para registro e transmissão de dados.</p>
 <p>- Coletor de Dados (Servidor HTTP): Recebe os dados das estações via requisições HTTP POST.</p>
 <p>- 1ª Etapa de Tratamento de Dados: Inclui a coleta de dados e o tratamento inicial das informações recebidas.</p>
 <p>- Banco de Dados Raw/Relacional: Armazena os dados brutos coletados.</p>
 
-### Sistema de Inventário
+<p> Sistema de Inventário</p>
 
 <p>- Gerenciamento de Sistema: Controla aspectos gerais do sistema.</p>
 <p>- Gerenciamento de Estações e Parâmetros: Gerencia as estações meteorológicas e seus parâmetros de coleta.</p>
 
-### 2ª Etapa de Tratamento de Dados e Enriquecimento de Dados
+<p> 2ª Etapa de Tratamento de Dados e Enriquecimento de Dados</p>
 
 <p>- Enriquecimento de Dados: Processa e enriquece os dados coletados.</p>
 <p>- Correlações/Dados/Parâmetros: Analisa correlações entre diferentes dados e parâmetros.</p>
 
-### Frontend
+<p> Frontend</p>
 
 <p>- Funcionalidades Administrativas: Interface para gerenciamento do sistema (Cargo Administrador).</p>
 <p>- Dashboards e Gráficos Interativos: Visualização dos dados coletados e processados.</p>
 <p>- Geração de Dashboards e Gráficos: Criação de relatórios visuais (Cargo Visualizador).</p>
 
-## 2.2 Fluxo de Dados
+<p> 2.2 Fluxo de Dados</p>
 
 <p>1. As Estações Meteorológicas coletam dados através de seus sensores.</p>
 <p>2. Os dados são enviados via requisição HTTP POST para o Coletor de Dados no Backend.</p>
@@ -56,38 +56,38 @@
 <p>5. A 2ª Etapa de Tratamento de Dados realiza o enriquecimento e correlações dos dados.</p>
 <p>6. O Frontend acessa os dados processados para exibição em dashboards e relatórios.</p>
 
-## 2.3 Tecnologias Utilizadas
+<p> 2.3 Tecnologias Utilizadas</p>
 
 <p>- Backend: Typescript e Node.js</p>
 <p>- Frontend: React e Typescript</p>
 <p>- Banco de Dados: MySQL (Relacional) e MongoDB (Raw)</p>
 <p>- IoT: Conceitos aplicados na coleta e transmissão de dados das estações meteorológicas</p>
 
-# 3. Funcionalidades
+## 3. Funcionalidades
 
-## 3.1 Coleta de Dados
+<p> 3.1 Coleta de Dados</p>
 
 <p>- Desenvolvimento de datalogger para estação meteorológica</p>
 <p>- Montagem de estações meteorológicas</p>
 <p>- Coleta periódica de dados (direção e velocidade do vento, índice pluviométrico, umidade, temperatura e pressão)</p>
 
-## 3.2 Processamento e Armazenamento
+<p> 3.2 Processamento e Armazenamento</p>
 
 <p>- Recepção dos dados das estações meteorológicas</p>
 <p>- Tratamento e armazenamento dos dados recebidos</p>
 
-## 3.3 Visualização e Análise
+<p>3.3 Visualização e Análise</p>
 
 <p>- Dashboards para visualização dos parâmetros meteorológicos</p>
 <p>- Geração de alertas</p>
 <p>- Mínimo de 3 relatórios</p>
 
-## 3.4 Gerenciamento
+<p> 3.4 Gerenciamento</p>
 
 <p>- Cadastro das estações, parâmetros, alertas e usuários</p>
 <p>- Controle de acesso (perfil administrador, perfil usuário visualizador)</p>
 
-## 3.5 Educacional
+<p> 3.5 Educacional</p>
 
 <p>- Tutorial para alunos sobre o significado de cada parâmetro meteorológico</p>
 <p>- Demonstração de conceitos matemáticos envolvidos nos cálculos dos parâmetros</p>
@@ -96,13 +96,13 @@
 
 <p>O sistema oferece diferentes funcionalidades dependendo do tipo de usuário:</p>
 
-### 4.1 Usuários Visualizadores
+<p> 4.1 Usuários Visualizadores</p>
 
 <p>- Acesso aos dashboards com dados coletados das estações meteorológicas</p>
 <p>- Geração de relatórios a partir dos dashboards</p>
 <p>- Acesso à página educacional com informações sobre parâmetros meteorológicos</p>
 
-### 4.2 Administrador (ADM)
+<p> 4.2 Administrador (ADM)</p>
 
 <p>- Acesso a todas as funcionalidades do Usuário Visualizador</p>
 <p>- CRUD (Criar, Ler, Atualizar, Deletar) de estações meteorológicas</p>
@@ -110,14 +110,16 @@
 <p>- CRUD de usuários</p>
 <p>- CRUD de parâmetros meteorológicos</p>
 
-### Utilização do Sistema
-## Para utilizar o sistema como ADM, siga estes passos:</br>
+<p> Utilização do Sistema</p>
+<p> Para utilizar o sistema como ADM, siga estes passos:</p>
+</br>
 
 <p>1. Faça login com sua conta de Adminstrador</p>
 <p>2. Acesse o menu de "Administração"</p>
 <p>3. Utilize as opções de gerenciamento de Usuário, Estações, Alertas e Parâmetros</p>
 
-## Para utilizar o sistema como Usuário Visualizador, siga estes passos:</br>
+<p> Para utilizar o sistema como Usuário Visualizador, siga estes passos:</p>
+</br>
 
 <p>1. Na página inicial, selecione a funcionalidade desejada no menu principal</p>
 <p>2. Para visualizar dashboards, escolha a opção correspondente e selecione os parâmetros de interesse</p>

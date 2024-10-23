@@ -13,15 +13,15 @@
 
 <h2>Metodologia Scrum</h2>
 
-<h4>O Scrum é uma estrutura ágil para gerenciamento e desenvolvimento de produtos complexos. Ele é amplamente utilizado no desenvolvimento de software, mas pode ser aplicado em uma variedade de projetos que exijam adaptabilidade, colaboração e entrega incremental de valor. O Scrum é centrado em pessoas e na forma como elas trabalham juntas para atingir objetivos comuns, promovendo transparência, inspeção e adaptação contínua durante o processo.</h4>
+<p>O Scrum é uma estrutura ágil para gerenciamento e desenvolvimento de produtos complexos. Ele é amplamente utilizado no desenvolvimento de software, mas pode ser aplicado em uma variedade de projetos que exijam adaptabilidade, colaboração e entrega incremental de valor. O Scrum é centrado em pessoas e na forma como elas trabalham juntas para atingir objetivos comuns, promovendo transparência, inspeção e adaptação contínua durante o processo.</p>
 
 <span id="padroes">
 
 <h2>Padrões estabelecidos pela equipe: </h2>
 
-<h4>Nesse tópico é abordado padrões definidos pela equipe, sendo eles padrões de branches, commits e PR's.</h4>
+<h3>Nesse tópico é abordado padrões definidos pela equipe, sendo eles padrões de branches, commits e PR's.</h3>
 
-<h3>Padrões de branches: </h3>
+<p>Padrões de branches: </p>
 <p>Para as <i>Tasks Branches</i> foi definido um padrão de nome, todas as <i>branches</i> de <i>task</i> são nomeadas com <i>Fix</i> ou <i>Feat</i> no começo, sendo <i>Fix</i> para correção de erros e <i>Feat</i> para desenvolvimento de novas <i>features</i>. Após a definição de <i>Fix</i> ou <i>Feat</i> colocamos o nome da <i>task</i> ou um nome que se refere ao nome da task.<br/> 
 Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/sistema-de-login</b>.<p>
 

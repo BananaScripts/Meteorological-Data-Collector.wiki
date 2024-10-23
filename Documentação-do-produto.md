@@ -22,7 +22,7 @@
 
 ![image](https://github.com/user-attachments/assets/3e76fa51-dda7-4f4b-ba2e-2764854f9b23)
 
-## 2.1 Componentes Principais
+<p> 2.1 Componentes Principais</p>
 
 <p> Backend
 

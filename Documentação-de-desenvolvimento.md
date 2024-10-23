@@ -41,7 +41,7 @@ Task Branch | _Branch_ para desenvolvimento de _tasks_, originária da _branch_ 
 
 <span id="entregas">
 
-### Entregas✅
+<h2> Entregas✅ </h2>
 
 Sprint ID | Data | Status | Relatório |
 ----------|------| --------|--------- |

@@ -1,5 +1,3 @@
-<h1 align="center">Documentação de desenvolvimento</h1>
-
 <p align="center">
      <a href="#padroes">Padrões</a> •
      <a href="#branches">Branches</a> •

@@ -28,10 +28,13 @@ NPM ou Yarn | 10.8 ou superiores |
 <p>Baixar arquivos com o _Git_</p>
 No caso de preferir usar o _Git_ para baixar os arquivos, siga o seguinte passo:
 Em uma pasta, use o seguinte comando no _cmd_ para baixar os arquivos do repositório _frontend_:
+
 ```
 git clone https://github.com/BananaScripts/Meteorological-Data-Collector-Frontend.git .
 ```
+
 Em outra pasta, use o seguinte comando no _cmd_ para baixar os arquivos do repositório _backend_:
+
 ```
 git clone https://github.com/BananaScripts/Meteorological-Data-Collector-Backend.git .
 ```
@@ -47,17 +50,21 @@ Após isso basta extrair os arquivos em pastas separadas.
 <h2> Frontend</h2>
 <p> Instalar dependências do projeto </p>
 Use o seguinte comando na raiz do projeto (seth/):
+
 ```
 npm install
 ```
+
 **AVISO**: Use o comando acima na pasta que se encontra o arquivo com as dependências (package.json)
  
 Rodar a aplicação
  
 Para rodar a aplicação use o seguinte comando:
+
 ```
 npm start
 ```
+
 A aplicação será hospedada localmente na porta 3000 ou 3001.
  
 >[!WARNING]
@@ -67,6 +74,7 @@ A aplicação será hospedada localmente na porta 3000 ou 3001.
  
 ### Instalar dependências do projeto
 Use o seguinte comando na pasta que foi extraido ou baixado os arquivos do backend:
+
 ```
 npm install
 ```
@@ -75,6 +83,7 @@ npm install
  
 ### Rodar o servidor de controle de rotas
 Na raiz do projeto, use o comando:
+
 ```
 npx ts-node-dev ./server.ts
 ```

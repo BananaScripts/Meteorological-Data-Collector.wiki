@@ -6,7 +6,7 @@
 
 <p> 1.1 Objetivo:</p>
 
-<p>Coletar, processar e apresentar dados meteorológicos de forma eficiente e educativa, proporcionando uma ferramenta para monitoramento ambiental e aprendizagem baseada em problemas para alunos do ensino médio.</p>
+<p>O objtivo deste projeto é desenvolver uma solução web que auxilie na coleta, processamento e visualização de dados gerados por estações meteorológica. O sistema desenvolvido deverá ser capaz de exibir dashboards interativos com as informações meteorológicas em tempo real, além de gerar relatórios e alertas automáticos. Além disso, a plataforma terá uma função educativa, explicando os cálculos e conceitos matemáticos por trás dos parâmetros meteorológicos, promovendo o aprendizado por meio da prática e do uso de problemas reais.​</p>
 
 <p> 1.2 Público-alvo</p>
 

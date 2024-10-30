@@ -6,7 +6,7 @@
      <a href="#backlog">Backlog</a> •
 </p>
 
-<h2>Padrões da equipe</h2>
+<h2>👥 Padrões da equipe</h2>
 
 <p></bold>Padrões de branches: </bold></P>
 <p>Para as <i>Tasks Branches</i> foi definido um padrão de nome, todas as <i>branches</i> de <i>task</i> são nomeadas com <i>Fix</i> ou <i>Feat</i> no começo, sendo <i>Fix</i> para correção de erros e <i>Feat</i> para desenvolvimento de novas <i>features</i>. Após a definição de <i>Fix</i> ou <i>Feat</i> colocamos o nome da <i>task</i> ou um nome que se refere ao nome da task.<br/> 

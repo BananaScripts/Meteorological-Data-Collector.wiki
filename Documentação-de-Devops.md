@@ -29,11 +29,11 @@ Deploy | Nome da ferramenta | Descrição da ferramenta |
 
 <h2> 🗺 Rastreabilidade de requisitos:</h2>
 <p>Os requisitos podem ser conferidos <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/wiki/Documenta%C3%A7%C3%A3o-de-desenvolvimento#product-backlog">AQUI</a> .</p>
-<p>*Padrões de branches: *</p>
+<p><bold>Padrões de branches: </bold></p>
 <p>Para as <i>Tasks Branches</i> foi definido um padrão de nome, todas as <i>branches</i> de <i>task</i> são nomeadas com <i>Fix</i> ou <i>Feat</i> no começo, sendo <i>Fix</i> para correção de erros e <i>Feat</i> para desenvolvimento de novas <i>features</i>. Após a definição de <i>Fix</i> ou <i>Feat</i> colocamos o nome da <i>task</i> ou um nome que se refere ao nome da task.<br/> 
 Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/sistema-de-login</b>.<p>
 
-<p>*Padrões de commits: *</p>
+<p><bold>Padrões de commits: </bold></p>
 <p>Os padrões de <i>commits</i> a seguir são aplicados no desenvolvimento ou correção de uma de uma parte do sistema, sempre fazendo referência à uma task do projeto. <br/>
 <p>No exemplo de uma <i>task</i> de desenvolver sistema de login, para todo commit na <i>task branch</i> referente à <i>task</i> de sistema de <i>login</i>, é necessário referenciar o número da <i>task</i>, por exemplo: caso o número da <i>task</i> de desenvolver sistema de <i>login</i> seja #18, todos os commits na <i>task branch</i> vão referenciar a <i>task</i>, desta forma o commit ficaria como no seguinte exemplo: <b>Add funcao de token(ref #18)</b>.</p>
 <p>Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
@@ -42,7 +42,7 @@ Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/si
 <li><b>Update: </b> Para atualização de código</li> 
 </p>
 
-<p>*Padrão da descrição do <i>pull request</i>: *</p>
+<p><bold>Padrão da descrição do <i>pull request</i>: </bold></p>
 <p>Os padrões definidos para as descrições dos pull requests são simples, basta comentar close ou fix e o número da task, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18</p>
 
 

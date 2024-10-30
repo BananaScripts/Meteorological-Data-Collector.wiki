@@ -62,18 +62,5 @@ Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/si
 
 <p>O deploy (ou implantação) é a etapa do processo de DevOps em que o software é disponibilizado para uso em ambientes de produção. Essa fase é crucial, pois envolve a transferência das mudanças feitas no código para um ambiente acessível aos usuários finais.</p>
 
-<h2> Banco de Dados Relacional: </h2>
-<p> 
-O banco de dados, de acordo com a arquitetura proposta, armazena os dados coletados das estações após o tratamento. 
-</p>
-
-<p> 
- De acordo com oque foi acordado com o grupo, o banco de dados, incialmente feito no Mysql, está utilizando o ORM Prisma que facilita o desenvolvimento do backend. O banco de dados, para ter seu deploy, foi alterado para o postgreesql, e teve seu deploy feito no site: Supabase.
-</p>
-
-<p> 
-O controle das versões é feito por meio das Branchs e dos commits feitos no repositorio Database, que é incluido no repositorio principal como um Submodulo.
-</p>
-
 <br/>
 

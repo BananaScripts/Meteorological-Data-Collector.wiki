@@ -1,5 +1,3 @@
-<br id="inicio">
-
 <p align="center">
      <a href="#Ferramentas">Ferramentas</a> •
      <a href="#Testes">Testes Unitários</a> • 
@@ -79,4 +77,3 @@ O controle das versões é feito por meio das Branchs e dos commits feitos no re
 
 <br/>
 
-<a href="#inicio">[Voltar ao início]</a>

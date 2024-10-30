@@ -43,12 +43,12 @@ Task Branch | _Branch_ para desenvolvimento de _tasks_, originária da _branch_ 
 
 <h2> Entregas✅ </h2>
 
-Sprint ID | Data | Status | Relatório |
-----------|------| --------|--------- |
-#1 | 09.09.2024 - 29.09.2024 | ✅ | <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/wiki/Sprint-%E2%80%90-1">Sprint 1</a>
-#2 | 30.09.2024 - 20.10.2024 | ❌ | <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/wiki/Sprint-%E2%80%90-2">Sprint 2</a> 
-#3 | 21.10.2024 - 10.11.2024 | ❌ | <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/wiki/Sprint-%E2%80%90-3">Sprint 3</a>
-#4 | 11.11.2024 - 01.12.2024 | ❌ | <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/wiki/Sprint-%E2%80%90-4">Sprint 4</a>
+Sprint ID | Data | Status  |
+----------|------| --------|
+#1 | 09.09.2024 - 29.09.2024 | ✅ | 
+#2 | 30.09.2024 - 20.10.2024 | ✅ |
+#3 | 21.10.2024 - 10.11.2024 | ❌ | 
+#4 | 11.11.2024 - 01.12.2024 | ❌ |
 
 <span id="backlog">
 
@@ -110,8 +110,6 @@ Sprint ID | Data | Status | Relatório |
 | 32     | Desenvolver resposta visual no frontend do alerta gerado.  | 3           | Média           | Alta          |
 | 33     | Adicionar a funcionalidade de acessar textos explicativos detalhados para cada tipo de parâmetro monitorado. | 4          | Baixa           | Baixa          |
 | 34     | Criar telas que mostrem explicações visuais sobre o significado e importância de cada parâmetro meteorológico, ajudando o usuário a interpretar os dados. | 4 | Baixa | Baixa |
-
-<a href="/Docs/BacklogPorSprint.pdf">Backlog separado por Sprint</a>
 
 ## User Stories 📖
 

@@ -1,16 +1,3 @@
-<p align="center">
-     <a href="#softwares">Softwares</a> •
-     <a href="#dependencias">Dependências</a> •
-     <a href="#comorodar">Como Rodar</a> • 
-     <a href="#frontend">Frontend</a> •
-     <a href="#backend">Backend</a> •
-     <a href="#bd">Banco de dados</a> •
-</p>
-
----
-
-<span id="softwares">
-
  ## 1 - Softwares Necessários
 É necessário ter instalado na sua máquina as seguintes tecnologias:
 
@@ -20,8 +7,6 @@
 | Git              | 2.46 ou superior   |
 | Prisma           | 5.16 ou superior   |
 | NPM ou Yarn      | 10.8 ou superior   |
-
-<span id="dependencias">
 
 ## 2 - Dependências
 
@@ -38,7 +23,6 @@
 
 ---
 
-<span id="comorodar">
 
 ## 3 - Como Rodar o Projeto
 
@@ -85,8 +69,6 @@ A aplicação será hospedada localmente na porta 3000 ou 3001.
 **AVISO:** Para que algumas funcionalidades funcionem, é necessário seguir os próximos passos!
 
 ---
-
-<span id="backend">
 
 ## 3.2 - Backend
 
@@ -148,7 +130,6 @@ npm run dev:Simulator    # Para o serviço Simulator
 
 ---
 
-<span id="bd">
 
 ## 3.4 - Banco de Dados
 

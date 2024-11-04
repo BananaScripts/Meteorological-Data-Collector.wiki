@@ -1,11 +1,11 @@
 ## 1 - Ferramentas Utilizadas🛠
 
-Área de Devops | Ferramenta | Descrição |
--------------------------|----------------|---------------------------|
-Testes | Nome da ferramenta | Descrição da ferramenta | 
-CI | Nome da ferramenta | Descrição da ferramenta | 
-QA | Nome da ferramenta | Descrição da ferramenta |
-Deploy | Nome da ferramenta | Descrição da ferramenta |
+Área de Devops | Ferramenta |
+-------------------------|----------------|
+Testes | Jest |
+CI | GitHub Actions | 
+QA | Nome da ferramenta |
+Deploy | Nome da ferramenta |
 
 ## 2 - Rastreabilidade de requisitos🗺
 ### 2.1 - Requisitos:

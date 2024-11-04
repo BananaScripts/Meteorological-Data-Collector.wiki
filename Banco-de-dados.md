@@ -8,39 +8,39 @@ Atualmente, o sistema conta com duas instancias do serviço externo Supabase (ht
 ***
 <br>
 
-## Organização de Branchs
+<h2>1 - Organização de Branchs</h2>
 
-### Main
+1.1 - Main
 * Utilizada para armazenar uma versão estável do banco de Dados.
 
-### Development
+1.2 - Development
 * Principal branch utilizada para o desenvolvimento, sempre deve servir como base para as branchs de Tasks
 
-### Branchs de Tasks
+1.3 - Branchs de Tasks
 * Sempre que uma tarefa do Backend precisar alterar algo no esquema do Banco, o desenvolvedor deve criar uma branch referenciando a task baseada na Development.
 
 ***
 <br>
 
-## Pull Requests
+<h2>2 - Pull Requests</h2>
 
-### Na main:
+2.1 - Na main:
 * Quando uma entrega acabar e o Database estiver funcionando corretamente
 
-### Na Development:
+2.2 - Na Development:
 * Quando uma Task for concluída.
 
 ***
 <br>
 
-## Versionamento do Banco de Dados
+3 - Versionamento do Banco de Dados
 
 Como cada Desenvolvedor utiliza uma branch própria, cada um possui algumas migrations especificas para sua tarefa. Portanto, há um versionamento do banco que é atualizado quando há um merge entre a branch da Task e da Development.
 
 ***
 <br>
 
-## Carga Mínima de Dados
+4 - Carga Mínima de Dados
 
 Após definir com o Responsável pelos testes (Antonio), foi decidido internamente que 5 dados para cada tabela seria suficiente como carga mínima.
 

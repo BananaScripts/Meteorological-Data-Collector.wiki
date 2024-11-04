@@ -19,49 +19,49 @@ Deploy | Nome da ferramenta |
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-**1.1.2 - Requisito 2: Montagem de uma estação meteorológica**
+**1.2 - Requisito 2: Montagem de uma estação meteorológica**
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-**1.1.3 - Requisito 3: Gerenciamento das estações, parâmetros, alertas e usuários**
+**1.3 - Requisito 3: Gerenciamento das estações, parâmetros, alertas e usuários**
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-**1.1.4 - Requisito 4: Recepção de dados das estações meteorológicas**
+**1.4 - Requisito 4: Recepção de dados das estações meteorológicas**
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-**1.1.5 - Requisito 5: Dashboards para visualização dos parâmetros meteorológicos**
+**1.5 - Requisito 5: Dashboards para visualização dos parâmetros meteorológicos**
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-**1.1.6 - Requisito 6: Geração de alertas**
+**1.6 - Requisito 6: Geração de alertas**
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-**1.1.7 - Requisito 7: Visualização dos alertas quando disparados**
+**1.7 - Requisito 7: Visualização dos alertas quando disparados**
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-**1.1.8 - Requisito 8: Tutorial para os alunos sobre o significado de cada parâmetro meteorológico**
+**1.8 - Requisito 8: Tutorial para os alunos sobre o significado de cada parâmetro meteorológico**
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>

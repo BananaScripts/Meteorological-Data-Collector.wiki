@@ -27,56 +27,56 @@ Deploy | Nome da ferramenta | Descrição da ferramenta |
 
 <h2> 🗺 Rastreabilidade de requisitos:</h2>
 <h3>Requisitos: </h3>
-<h3>Requisito 1: Captação de dados das estações ao longo do tempo</h3>
+<p><bold>Requisito 1: Captação de dados das estações ao longo do tempo</bold></p>
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<h3>Requisito 2: Montagem de uma estação meteorológica</h3>
+<p><bold>Requisito 2: Montagem de uma estação meteorológica</bold></p>
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<h3>Requisito 3: Gerenciamento das estações, parâmetros, alertas e usuários</h3>
+<p><bold>Requisito 3: Gerenciamento das estações, parâmetros, alertas e usuários</bold></p>
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<h3>Requisito 4: Recepção de dados das estações meteorológicas</h3>
+<p><bold>Requisito 4: Recepção de dados das estações meteorológicas</bold></p>
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<h3>Requisito 5: Dashboards para visualização dos parâmetros meteorológicos</h3>
+<p><bold>Requisito 5: Dashboards para visualização dos parâmetros meteorológicos</bold></p>
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<h3>Requisito 6: Geração de alertas</h3>
+<p><bold>Requisito 6: Geração de alertas</bold></p>
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<h3>Requisito 7: Visualização dos alertas quando disparados</h3>
+<p><bold>Requisito 7: Visualização dos alertas quando disparados</bold></p>
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<h3>Requisito 8: Tutorial para os alunos sobre o significado de cada parâmetro meteorológico</h3>
+<p><bold>Requisito 8: Tutorial para os alunos sobre o significado de cada parâmetro meteorológico</bold></p>
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>

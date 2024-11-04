@@ -3,8 +3,8 @@
 Área de Devops | Ferramenta |
 -------------------------|----------------|
 Testes | Jest |
-CI | GitHub Actions | 
-QA | Nome da ferramenta |
+Entrega Contínua | GitHub Actions | 
+Garantia de Qualidade | Nome da ferramenta |
 Deploy | Nome da ferramenta |
 
 ## 2 - Rastreabilidade de requisitos🗺

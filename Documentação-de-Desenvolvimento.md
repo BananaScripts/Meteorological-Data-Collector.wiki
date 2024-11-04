@@ -1,11 +1,3 @@
-<p align="center">
-     <a href="#padroes">Padrões</a> •
-     <a href="#branches">Branches</a> •
-     <a href="#rotas">Documentação das rotas</a> •
-     <a href="#entregas">Entregas</a> •
-     <a href="#backlog">Backlog</a> •
-</p>
-
 ## 1 - Padrões da equipe👥
 
 ### 1.1 - Padrões de branches:
@@ -27,8 +19,6 @@ Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
 
 Os padrões definidos para as descrições dos pull requests são simples, basta comentar close ou fix e o número da task, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18
 
-<span id="branches">
-
 ## 2 - Branches🗂
 
 Branch | Descrição |
@@ -37,13 +27,9 @@ Main| _Branch_ com uma versão estável do produto. |
 Development | _Branch_ com uma versão instável do produto, é a _branch_ base para desenvolver novas _features_. | 
 Task Branch | _Branch_ para desenvolvimento de _tasks_, originária da _branch_ _development_. |
 
-<span id="rotas">
-
 ## 3 - Rotas🔀
 
 <a href="https://app.swaggerhub.com/apis-docs/KAUERIKI/Seth/1.0.0"> Documentação de rotas no swagger </a>
-
-<span id="entregas">
 
 ## 4 - Entregas✅ 
 

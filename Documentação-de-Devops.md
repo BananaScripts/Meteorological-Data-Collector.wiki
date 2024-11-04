@@ -1,13 +1,3 @@
-<p align="center">
-     <a href="#Ferramentas">Ferramentas</a> •
-     <a href="#Rastreabilidade">Rastreabilidade</a> • 
-     <a href="#Testes">Testes Unitários</a> • 
-     <a href="#QA">Garantia de Qualidade </a> •
-     <a href="#Deploy">Deploy</a> 
-</p>
-
-<span id="Ferramentas">
-
 ## 1 - Ferramentas Utilizadas🛠
 
 Área de Devops | Ferramenta | Descrição |
@@ -16,8 +6,6 @@ Testes | Nome da ferramenta | Descrição da ferramenta |
 CI | Nome da ferramenta | Descrição da ferramenta | 
 QA | Nome da ferramenta | Descrição da ferramenta |
 Deploy | Nome da ferramenta | Descrição da ferramenta |
-
-<span id="Rastreabilidade">
 
 ## 2 - Rastreabilidade de requisitos🗺
 ### 2.1 - Requisitos:
@@ -96,21 +84,14 @@ Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
 ### 2.3 - Padrão da descrição do <i>pull request</i>:
 Os padrões definidos para as descrições dos pull requests são simples, basta comentar close ou fix e o número da task, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18
 
-
-<span id="Testes">
-
 ## 3 - Testes✅
 
 A área de testes em DevOps é fundamental para garantir a qualidade e a confiabilidade do software ao longo do ciclo de desenvolvimento. Ela envolve a integração contínua de testes automatizados, que são executados em diferentes fases do pipeline de CI/CD (Integração Contínua/Entrega Contínua). Isso permite identificar e corrigir problemas rapidamente, reduzindo o tempo de feedback e aumentando a eficiência do processo.
 
 
-<span id="QA">
-
 ## 4 - Garantia de qualidade⭐️⭐️⭐️
 
 A área de Quality Assurance (QA) em DevOps é crucial para garantir que o software atenda aos padrões de qualidade esperados antes de ser liberado. QA envolve um conjunto de práticas e processos focados na identificação e prevenção de defeitos, assegurando que o produto final funcione corretamente e atenda às necessidades dos usuários.
-
-<span id="Deploy">
 
 ## 5 - Deploy Automático🌐
 

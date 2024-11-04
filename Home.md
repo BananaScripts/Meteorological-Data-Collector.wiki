@@ -28,13 +28,17 @@ O que você encontrará em cada página da documentação:
 ### Configuração de Ambiente:
 
 1 - Softwares que precisarão ser instalados para rodar o projeto
+<br>
 2 - Dependências utilizadas
+<br>
 3 - Como rodar o projeto
 
 ### Documentação de Desenvolvimento
 
 1 e 2 - Padrões utilizados ao longo do desenvolvimento do projeto, como branches, commits e pull requests
+<br>
 3 Rotas
+<br>
 4 O que foi entregado em cada sprint
 
 ### Documentação de Devops
@@ -45,15 +49,21 @@ O que você encontrará em cada página da documentação:
 ### Documentação do Produto
 
 1 - Visão geral do produto
+<br>
 2 - Arquitetura do sistema
+<br>
 3 - Funcionalidades
+<br>
 4 - Como o usuário(seja administrador ou visualisador) utilizará o sistema
 
 ### Banco de Dados
 
 1 - Organização das branchs do submódulo de Banco de Dados
+<br>
 2 - Padrão de pull requests do Banco de Dados
+<br>
 3 - Versionamento de Banco de Dados
+<br>
 4 - Carga mínima permitida
 
 

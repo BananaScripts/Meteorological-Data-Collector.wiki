@@ -33,14 +33,14 @@ Atualmente, o sistema conta com duas instancias do serviço externo Supabase (ht
 ***
 <br>
 
-3 - Versionamento do Banco de Dados
+<h2>3 - Versionamento do Banco de Dados</h2>
 
 Como cada Desenvolvedor utiliza uma branch própria, cada um possui algumas migrations especificas para sua tarefa. Portanto, há um versionamento do banco que é atualizado quando há um merge entre a branch da Task e da Development.
 
 ***
 <br>
 
-4 - Carga Mínima de Dados
+<h2>4 - Carga Mínima de Dados</h2>
 
 Após definir com o Responsável pelos testes (Antonio), foi decidido internamente que 5 dados para cada tabela seria suficiente como carga mínima.
 

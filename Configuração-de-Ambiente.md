@@ -7,7 +7,7 @@
 
 ---
 
- ## Softwares Necessários
+ ## 1. Softwares Necessários
 É necessário ter instalado na sua máquina as seguintes tecnologias:
 
 | Tecnologia      | Versão            |
@@ -18,7 +18,7 @@
 | NPM ou Yarn      | 10.8 ou superior   |
 
 
-## Dependências
+## 2. Dependências
 
 <p> Front-end </p>
 
@@ -33,7 +33,7 @@
 
 ---
 
-## Como Rodar o Projeto
+## 3. Como Rodar o Projeto
 
 <p><bold> Baixar os Arquivos dos Repositórios </bold></p>
 
@@ -57,7 +57,7 @@ Após isso, basta extrair os arquivos em pastas separadas.
 
 ---
 
-## Frontend
+## 3.1 Frontend
 
  Instalar Dependências do Projeto
 Use o seguinte comando na raiz do projeto:
@@ -134,7 +134,7 @@ npm run dev:Simulator    # Para o serviço Simulator
 
 ---
 
-## Banco de Dados
+## 3.3 Banco de Dados
 
 Antes de tudo, o banco de dados não deve rodar de forma isolada. É necessário utilizá-lo como um submódulo do Backend.
 
@@ -167,7 +167,7 @@ npm run DB:Deploy
 
 ---
 
-## Padrão de Migration
+## 3.4 Padrão de Migration
 1. Número da Migration, em ordem crescente, sem repetição.
 2. Função que foi executada/alterada.
 3. Tabela ou Schema que foi alterado.

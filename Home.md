@@ -38,8 +38,6 @@ O que você encontrará em cada página da documentação:
 1 e 2 - Padrões utilizados ao longo do desenvolvimento do projeto, como branches, commits e pull requests
 <br>
 3 - Rotas
-<br>
-4- O que foi entregado em cada sprint
 
 ### Documentação de Devops
 

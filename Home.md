@@ -5,3 +5,56 @@
      <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/wiki/Documenta%C3%A7%C3%A3o-de-desenvolvimento">Documentação do Desenvolvimento</a> 
      • <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/wiki/Banco-de-dados"> Banco de dados</a> 
 </p>
+
+## Seja bem-vindo à documentação do projeto! 
+
+Olá, desenvolvedor(a)! É ótimo ter você aqui. Este manual foi criado para facilitar a comunicação entre o Banana Script e você, que está explorando nosso projeto. Estamos animados com seu interesse!
+
+O objetivo principal deste documento é garantir que você tenha uma compreensão completa do sistema e fornecer um guia claro para o desenvolvimento. Ao longo deste material, abordaremos diversos tópicos que irão te ajudar a navegar pelo projeto e implementar novas funcionalidades de forma tranquila.
+
+## Este documento tem como objetivo
+
+- Apresentar uma visão geral dos padrões e práticas adotados pela equipe de desenvolvimento.
+- Descrever a configuração do ambiente de desenvolvimento e os pré-requisitos necessários.
+- Documentar o modelo de banco de dados, incluindo tabelas e relacionamentos.
+- Explicar os workflows de integração contínua e o processo de deploy automatizado.
+- Definir o processo de deploy para os ambientes de produção e homologação.
+- Detalhar os testes e as estratégias de qualidade que garantem a confiabilidade do sistema.
+
+## Sumário
+
+O que você encontrará em cada página da documentação:
+
+**Configuração de Ambiente:**
+
+1 - Softwares que precisarão ser instalados para rodar o projeto
+2 - Dependências utilizadas
+3 - Como rodar o projeto
+
+**Documentação de Desenvolvimento**
+
+1 e 2 - Padrões utilizados ao longo do desenvolvimento do projeto, como branches, commits e pull requests
+3 Rotas
+4 O que foi entregado em cada sprint
+
+**Documentação de Devops**
+
+- Ferramentas utilizadas para cada área de Devops
+- Ciclo de Devops realizado pela equipe
+
+**Documentação do Produto**
+
+1 - Visão geral do produto
+2 - Arquitetura do sistema
+3 - Funcionalidades
+4 - Como o usuário(seja administrador ou visualisador) utilizará o sistema
+
+**Banco de Dados**
+
+1 - Organização das branchs do submódulo de Banco de Dados
+2 - Padrão de pull requests do Banco de Dados
+3 - Versionamento de Banco de Dados
+4 - Carga mínima permitida
+
+
+

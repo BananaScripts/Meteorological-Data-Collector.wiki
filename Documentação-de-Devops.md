@@ -1,7 +1,6 @@
 <p align="center">
      <a href="#Ferramentas">Ferramentas</a> •
      <a href="#Testes">Testes Unitários</a> • 
-     <a href="#CI">Continuous Integration</a> •
      <a href="#QA">Garantia de Qualidade </a> •
      <a href="#Deploy">Deploy</a> 
 </p>
@@ -101,12 +100,6 @@ Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/si
 <h4><bold>4.3 - Padrão da descrição do <i>pull request</i>: </bold></h4>
 <p>Os padrões definidos para as descrições dos pull requests são simples, basta comentar close ou fix e o número da task, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18</p>
 
-
-<span id="CI">
-
-<h2>5 - Entrega Contínua🚚</h2>
-
-<p>A Integração Contínua (CI) é uma prática central no DevOps que visa automatizar o processo de integração de código. Nela, os desenvolvedores enviam suas alterações de código para um repositório central com frequência, muitas vezes várias vezes ao dia. Após cada commit, uma série de testes automatizados é executada para garantir que o novo código não quebre funcionalidades existentes e que atenda aos critérios de qualidade.</p>
 
 <span id="QA">
 

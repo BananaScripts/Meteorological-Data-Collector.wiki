@@ -6,7 +6,7 @@
      • <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/wiki/Banco-de-dados"> Banco de dados</a> 
 </p>
 
-## Seja bem-vindo à documentação do projeto! 
+Seja bem-vindo à documentação do projeto! 
 
 Olá, desenvolvedor(a)! É ótimo ter você aqui. Este manual foi criado para facilitar a comunicação entre o Banana Script e você, que está explorando nosso projeto. Estamos animados com seu interesse!
 

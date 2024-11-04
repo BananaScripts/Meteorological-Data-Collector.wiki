@@ -20,70 +20,70 @@ Deploy | Nome da ferramenta | Descrição da ferramenta |
 <span id="Rastreabilidade">
 
 <h2>2 - Rastreabilidade de requisitos🗺</h2>
-<h3> Requisitos: </h3>
-<p><bold>2.1 - Requisito 1: Captação de dados das estações ao longo do tempo</bold></p>
+<h3> 2.1 - Requisitos: </h3>
+<p><bold>2.1.1 - Requisito 1: Captação de dados das estações ao longo do tempo</bold></p>
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<p><bold>2.2 - Requisito 2: Montagem de uma estação meteorológica</bold></p>
+<p><bold>2.1.2 - Requisito 2: Montagem de uma estação meteorológica</bold></p>
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<p><bold>2.3 - Requisito 3: Gerenciamento das estações, parâmetros, alertas e usuários</bold></p>
+<p><bold>2.1.3 - Requisito 3: Gerenciamento das estações, parâmetros, alertas e usuários</bold></p>
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<p><bold>2.4 - Requisito 4: Recepção de dados das estações meteorológicas</bold></p>
+<p><bold>2.1.4 - Requisito 4: Recepção de dados das estações meteorológicas</bold></p>
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<p><bold>2.5 - Requisito 5: Dashboards para visualização dos parâmetros meteorológicos</bold></p>
+<p><bold>2.1.5 - Requisito 5: Dashboards para visualização dos parâmetros meteorológicos</bold></p>
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<p><bold>2.6 - Requisito 6: Geração de alertas</bold></p>
+<p><bold>2.1.6 - Requisito 6: Geração de alertas</bold></p>
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<p><bold>2.7 - Requisito 7: Visualização dos alertas quando disparados</bold></p>
+<p><bold>2.1.7 - Requisito 7: Visualização dos alertas quando disparados</bold></p>
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<p><bold>2.8 - Requisito 8: Tutorial para os alunos sobre o significado de cada parâmetro meteorológico</bold></p>
+<p><bold>2.1.8 - Requisito 8: Tutorial para os alunos sobre o significado de cada parâmetro meteorológico</bold></p>
 <details>
  <p>Prioridade: Média</p>
  <p>Issues relacionada ao requisito:</p>
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-<h3><bold>3 - Padrões</bold></h3>
+<h3><bold>2.2 - Padrões</bold></h3>
 <p>Os seguintes tópicos descrevem padrões definidos a rastreabilidade dos requisitos</p>
-<h4><bold>3.1- Padrões de branches: </bold></h4>
+<h4><bold>2.2.1- Padrões de branches: </bold></h4>
 <p>Para as <i>Tasks Branches</i> foi definido um padrão de nome, todas as <i>branches</i> de <i>task</i> são nomeadas com <i>Fix</i> ou <i>Feat</i> no começo, sendo <i>Fix</i> para correção de erros e <i>Feat</i> para desenvolvimento de novas <i>features</i>. Após a definição de <i>Fix</i> ou <i>Feat</i> colocamos o nome da <i>task</i> ou um nome que se refere ao nome da task.<br/> 
 Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/sistema-de-login</b>.<p>
 
-<h4><bold>3.2 - Padrões de commits: </bold></h4>
+<h4><bold>2.2.2 - Padrões de commits: </bold></h4>
 <p>Os padrões de <i>commits</i> a seguir são aplicados no desenvolvimento ou correção de uma de uma parte do sistema, sempre fazendo referência à uma task do projeto. <br/>
 <p>No exemplo de uma <i>task</i> de desenvolver sistema de login, para todo commit na <i>task branch</i> referente à <i>task</i> de sistema de <i>login</i>, é necessário referenciar o número da <i>task</i>, por exemplo: caso o número da <i>task</i> de desenvolver sistema de <i>login</i> seja #18, todos os commits na <i>task branch</i> vão referenciar a <i>task</i>, desta forma o commit ficaria como no seguinte exemplo: <b>Add funcao de token(ref #18)</b>.</p>
 <p>Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
@@ -92,7 +92,7 @@ Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/si
 <li><b>Update: </b> Para atualização de código</li> 
 </p>
 
-<h4><bold>3.3 - Padrão da descrição do <i>pull request</i>: </bold></h4>
+<h4><bold>2.3 - Padrão da descrição do <i>pull request</i>: </bold></h4>
 <p>Os padrões definidos para as descrições dos pull requests são simples, basta comentar close ou fix e o número da task, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18</p>
 
 

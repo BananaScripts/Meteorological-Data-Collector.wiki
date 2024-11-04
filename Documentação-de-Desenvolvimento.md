@@ -20,7 +20,7 @@ Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/si
 <li><b>Fix: </b>Para correção de algo no código;</li>
 <li><b>Update: </b> Para atualização de código</li> 
 </p>
-
+<br>
 <p><bold>1.3 - Padrão da descrição do <i>pull request</i>: </bold></p>
 <p>Os padrões definidos para as descrições dos pull requests são simples, basta comentar close ou fix e o número da task, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18</p>
 

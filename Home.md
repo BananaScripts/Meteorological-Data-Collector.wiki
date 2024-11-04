@@ -25,7 +25,7 @@ O objetivo principal deste documento é garantir que você tenha uma compreensã
 
 O que você encontrará em cada página da documentação:
 
-### Configuração de Ambiente:
+### Configuração de Ambiente: 
 
 1 - Softwares que precisarão ser instalados para rodar o projeto
 <br>
@@ -37,9 +37,9 @@ O que você encontrará em cada página da documentação:
 
 1 e 2 - Padrões utilizados ao longo do desenvolvimento do projeto, como branches, commits e pull requests
 <br>
-3 Rotas
+3 - Rotas
 <br>
-4 O que foi entregado em cada sprint
+4- O que foi entregado em cada sprint
 
 ### Documentação de Devops
 

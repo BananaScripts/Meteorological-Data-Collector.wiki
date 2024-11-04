@@ -7,7 +7,7 @@
 
 ---
 
- ## 1. Softwares Necessários
+ ## 1 - Softwares Necessários
 É necessário ter instalado na sua máquina as seguintes tecnologias:
 
 | Tecnologia      | Versão            |
@@ -18,7 +18,7 @@
 | NPM ou Yarn      | 10.8 ou superior   |
 
 
-## 2. Dependências
+## 2 - Dependências
 
 <p> Front-end </p>
 
@@ -33,7 +33,7 @@
 
 ---
 
-## 3. Como Rodar o Projeto
+## 3 - Como Rodar o Projeto
 
 <p><bold> Baixar os Arquivos dos Repositórios </bold></p>
 
@@ -77,7 +77,7 @@ A aplicação será hospedada localmente na porta 3000 ou 3001.
 
 ---
 
-## Backend
+## 3.2 - Backend
 
 <p><bold> Como Rodar o Backend Localmente </bold></p>
 Instale as dependências na raiz do backend:
@@ -134,7 +134,7 @@ npm run dev:Simulator    # Para o serviço Simulator
 
 ---
 
-## 3.3 Banco de Dados
+## 3.4 - Banco de Dados
 
 Antes de tudo, o banco de dados não deve rodar de forma isolada. É necessário utilizá-lo como um submódulo do Backend.
 
@@ -167,7 +167,7 @@ npm run DB:Deploy
 
 ---
 
-## 3.4 Padrão de Migration
+## 3.5 - Padrão de Migration
 1. Número da Migration, em ordem crescente, sem repetição.
 2. Função que foi executada/alterada.
 3. Tabela ou Schema que foi alterado.

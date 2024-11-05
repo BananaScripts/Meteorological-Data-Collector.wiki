@@ -95,7 +95,10 @@ Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
 <li><b>Update: </b> Para atualização de código</li> 
 
 ### 2.4 - Padrão do <i>pull request</i>:
-Os padrões definidos para os pull requests são simples, basta comentar close ou fix e o número da task ou colocar o número da task no nome do pull request, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18 ou nome do pull request # 18
+Os padrões definidos para os pull requests são simples, basta comentar close ou fix e o número da task ou colocar o número da task no nome do pull request, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18 ou nome do pull request # 18.
+
+### 2.5 - Exceções
+Foi definido que para **pequenas** correções de código para suportar um PR ou resolver conflitos, não é obrigatório seguir o padrão de _branch_ e _commits_ referenciados, caso a alteração seja grande, é obrigatório seguir os padrões.
 
 ## 3 - Testes
 

@@ -93,25 +93,7 @@ A área de testes em DevOps é fundamental para garantir a qualidade e a confiab
 
 ## 4 - Release
 
-### 4.1 - Padrões de branches:
-Para as <i>Tasks Branches</i> foi definido um padrão de nome, todas as <i>branches</i> de <i>task</i> são nomeadas com <i>Fix</i> ou <i>Feat</i> no começo, sendo <i>Fix</i> para correção de erros e <i>Feat</i> para desenvolvimento de novas <i>features</i>. Após a definição de <i>Fix</i> ou <i>Feat</i> colocamos o nome da <i>task</i> ou um nome que se refere ao nome da task.<br/> 
-Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/sistema-de-login</b>.
-
-### 4.2 - Padrões de commits:
-Os padrões de <i>commits</i> a seguir são aplicados no desenvolvimento ou correção de uma de uma parte do sistema, sempre fazendo referência à uma task do projeto. <br/>
-No exemplo de uma <i>task</i> de desenvolver sistema de login, para todo commit na <i>task branch</i> referente à <i>task</i> de sistema de <i>login</i>, é necessário referenciar o número da <i>task</i>, por exemplo: caso o número da <i>task</i> de desenvolver sistema de <i>login</i> seja #18, todos os commits na <i>task branch</i> vão referenciar a <i>task</i>, desta forma o commit ficaria como no seguinte exemplo: <b>Add funcao de token(ref #18)</b>.
-
-Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
-<li><b>Add: </b>Para adição de algo no código;</li>
-<li><b>Fix: </b>Para correção de algo no código;</li>
-<li><b>Update: </b> Para atualização de código</li> 
-
-<br>
-
-### 4.3 - Padrão da descrição do <i>pull request</i>:
-
-Os padrões definidos para as descrições dos pull requests são simples, basta comentar close ou fix e o número da task, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18
-
+A versão estável do projeto é mantida na branch main. Após a execução e validação de todos os testes, que garantem que as funcionalidades desenvolvidas estão operando conforme o esperado e sem regressões, realizamos o merge da branch de desenvolvimento para a main, incorporando as últimas atualizações e melhorias ao código estável. Esse processo assegura que a main contenha sempre uma versão funcional e pronta para produção, minimizando riscos e mantendo a qualidade do sistema.
 
 ## 5 - Deploy Automático🌐
 

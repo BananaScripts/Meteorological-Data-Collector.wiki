@@ -10,7 +10,7 @@ Deploy | Nome da ferramenta |
 <img width="350" alt="devops" src="https://github.com/user-attachments/assets/68397b0c-530e-475d-b51b-1e4e28ca94fa">
 
 
-## 1 - Rastreabilidade de requisitos🗺
+## 1 - Rastreabilidade de requisitos
 ### - Requisitos:
 **1.1 - Requisito 1: Captação de dados das estações ao longo do tempo**
 <details>
@@ -68,7 +68,7 @@ Deploy | Nome da ferramenta |
  <p>Branches relacionadas ao requisito:</p>
 </details>
 
-## 2 - Padrões👥
+## 2 - Padrões
 
  Os seguintes tópicos descrevem padrões definidos a rastreabilidade dos requisitos
 ### 2.1- Padrões de branches:
@@ -88,15 +88,15 @@ Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
 ### 2.3 - Padrão do <i>pull request</i>:
 Os padrões definidos para os pull requests são simples, basta comentar close ou fix e o número da task ou colocar o número da task no nome do pull request, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18 ou nome do pull request # 18
 
-## 3 - Testes✅
+## 3 - Testes
 
 A área de testes em DevOps é fundamental para garantir a qualidade e a confiabilidade do software ao longo do ciclo de desenvolvimento. Ela envolve a integração contínua de testes automatizados, que são executados em diferentes fases do pipeline de CI/CD (Integração Contínua/Entrega Contínua). Isso permite identificar e corrigir problemas rapidamente, reduzindo o tempo de feedback e aumentando a eficiência do processo.
 
-## 4 - Release🧣
+## 4 - Release
 
 A versão estável do projeto é mantida na branch main. Após a execução e validação de todos os testes, que garantem que as funcionalidades desenvolvidas estão operando conforme o esperado e sem regressões, realizamos o merge da branch de desenvolvimento para a main, incorporando as últimas atualizações e melhorias ao código estável. Esse processo assegura que a main contenha sempre uma versão funcional e pronta para produção, minimizando riscos e mantendo a qualidade do sistema.
 
-## 5 - Deploy Automático🌐
+## 5 - Deploy Automático
 
 O deploy (ou implantação) é a etapa do processo de DevOps em que o software é disponibilizado para uso em ambientes de produção. Essa fase é crucial, pois envolve a transferência das mudanças feitas no código para um ambiente acessível aos usuários finais.
 

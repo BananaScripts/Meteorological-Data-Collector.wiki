@@ -133,37 +133,32 @@ npm run dev:Simulator    # Para o serviço Simulator
 
 ## 3.4 - Banco de Dados
 
-Antes de tudo, o banco de dados não deve rodar de forma isolada. É necessário utilizá-lo como um submódulo do Backend.
+> Podem haver variações, dependendo da instancia do Banco de dados deseja se conectar (Desenvolvimento e Produção)
 
-**Requisitos**
-Como o sistema por padrão se conecta ao banco de desenvolvimento, siga os passos:
+De forma geral, é necessário:
 
- Conexão ao Banco de Desenvolvimento
-Não altere o arquivo `.env` (localizado na wiki do submódulo do banco de dados).
+**Criar um arquivo .env na raiz do Backend**
 
-Rode os comandos abaixo na raiz do Backend:
-```bash
+Esse arquivo deve conter:
+```
+DATABASE_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-us-west-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
+DIRECT_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-us-west-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
+``` 
+
+**Instalar as Dependencias**
+
+Abrir o terminal na raiz do backend e digitar:
+
+```
+npm install
+```
+
+**Rodar Schema do Prisma e Reiniciar o Banco**
+
+No mesmo terminal usado para instalar as dependências, digite:
+```
 npm run DB
 ```
-Esse comando gera o schema e as migrations do Prisma.
-
- Conexão ao Banco de Produção
-No arquivo `.env`, haverá quatro variáveis:
-- Deploy_URL
-- Deploy_Direct_URL
-- Database_URL
-- Direct_URL
-
-Delete `Database_URL` e `Direct_URL`. Renomeie `Deploy_URL` para `DATABASE_URL` e `Deploy_Direct_URL` para `DIRECT_URL`.
-
-**Atualização do Banco de Produção**
-
-Não use esse comando caso haja dúvida. Apenas deve ser rodado quando houver um PR para a Main:
-```bash
-npm run DB:Deploy
-```
-
----
 
 ## 3.5 - Padrão de Migration
 1. Número da Migration, em ordem crescente, sem repetição.

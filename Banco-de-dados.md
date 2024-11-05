@@ -55,7 +55,7 @@ Após definir com o Responsável pelos testes (Antonio), foi decidido internamen
 
 Sempre que um desenvolvedor estiver na sua própria branch do Banco de dados, ele pode criar uma migration para atualizar o banco de dados. Porém, há um padrão de Migration a ser seguido, visando o melhor controle das diversas alterações que haverão no banco de dados.
 
-### Padrão de Migration:
+**Padrão de Migration:**
 
 1. Numero da Migration, em ordem crescente
 
@@ -70,13 +70,13 @@ Sempre que um desenvolvedor estiver na sua própria branch do Banco de dados, el
 <br>
 
 
-## Como Rodar:
+**Como Rodar:**
 
 > Podem haver variações, dependendo da instancia do Banco de dados deseja se conectar (Desenvolvimento e Produção)
 
 De forma geral, é necessário:
 
-### Criar um arquivo .env na raiz do Backend
+**Criar um arquivo .env na raiz do Backend**
 
 Esse arquivo deve conter:
 ```
@@ -84,7 +84,7 @@ DATABASE_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-
 DIRECT_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-us-west-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
 ``` 
 
-### Instalar as Dependencias
+**Instalar as Dependencias**
 
 Abrir o terminal na raiz do backend e digitar:
 
@@ -92,7 +92,7 @@ Abrir o terminal na raiz do backend e digitar:
 npm install
 ```
 
-### Rodar Schema do Prisma e Reiniciar o Banco
+**Rodar Schema do Prisma e Reiniciar o Banco**
 
 No mesmo terminal usado para instalar as dependências, digite:
 ```

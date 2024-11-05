@@ -6,7 +6,8 @@ Testes | Jest |
 Entrega Contínua | GitHub Actions | 
 Deploy | Nome da ferramenta |
 
-<img width="365" alt="devops" src="https://github.com/user-attachments/assets/b746e8e1-b98a-49f5-b24f-2f871e6e8422">
+
+<img width="350" alt="devops" src="https://github.com/user-attachments/assets/68397b0c-530e-475d-b51b-1e4e28ca94fa">
 
 
 ## 1 - Rastreabilidade de requisitos🗺

@@ -64,7 +64,7 @@ Sempre que um desenvolvedor estiver na sua própria branch do Banco de dados, el
 3. Tabela ou Schema que foi alterado 
 
 
-#### Exemplo: 003-alterTable-Alarmes
+**Exemplo: 003-alterTable-Alarmes**
 
 ***
 <br>

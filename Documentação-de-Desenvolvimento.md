@@ -1,4 +1,4 @@
-## 1 - Padrões da equipe👥
+## 1 - Padrões da equipe
 
 ### 1.1 - Padrões de branches:
 Para as <i>Tasks Branches</i> foi definido um padrão de nome, todas as <i>branches</i> de <i>task</i> são nomeadas com <i>Fix</i> ou <i>Feat</i> no começo, sendo <i>Fix</i> para correção de erros e <i>Feat</i> para desenvolvimento de novas <i>features</i>. Após a definição de <i>Fix</i> ou <i>Feat</i> colocamos o nome da <i>task</i> ou um nome que se refere ao nome da task.<br/> 
@@ -19,7 +19,7 @@ Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
 
 Os padrões definidos para as descrições dos pull requests são simples, basta comentar close ou fix e o número da task, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18
 
-## 2 - Branches🗂
+## 2 - Branches
 
 Branch | Descrição |
 -------------------------|---------------------------|
@@ -27,6 +27,6 @@ Main| _Branch_ com uma versão estável do produto. |
 Development | _Branch_ com uma versão instável do produto, é a _branch_ base para desenvolver novas _features_. | 
 Task Branch | _Branch_ para desenvolvimento de _tasks_, originária da _branch_ _development_. |
 
-## 3 - Rotas🔀
+## 3 - Rotas
 
 <a href="https://app.swaggerhub.com/apis-docs/KAUERIKI/Seth/1.0.0"> Documentação de rotas no swagger </a>

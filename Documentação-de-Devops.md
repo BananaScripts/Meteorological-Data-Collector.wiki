@@ -11,8 +11,8 @@ Deploy | Nome da ferramenta |
 
 
 ## 1 - Rastreabilidade de requisitos🗺
-### 1.1 - Requisitos:
-**1.1.1 - Requisito 1: Captação de dados das estações ao longo do tempo**
+### - Requisitos:
+**1.1 - Requisito 1: Captação de dados das estações ao longo do tempo**
 <details>
  <p>Prioridade: Alta</p>
  <p>Issues relacionada ao requisito:</p>

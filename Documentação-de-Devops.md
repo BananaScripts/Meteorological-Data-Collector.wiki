@@ -1,4 +1,4 @@
-## Ferramentas Utilizadas🛠
+## Ferramentas Utilizadas
 
 Área de Devops | Ferramenta |
 -------------------------|----------------|

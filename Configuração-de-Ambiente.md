@@ -145,17 +145,9 @@ DATABASE_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-
 DIRECT_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-us-west-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
 ``` 
 
-**Instalar as Dependencias**
-
-Abrir o terminal na raiz do backend e digitar:
-
-```
-npm install
-```
-
 **Rodar Schema do Prisma e Reiniciar o Banco**
 
-No mesmo terminal usado para instalar as dependências, digite:
+Abra um terminal na raiz do Backend, digite:
 ```
 npm run DB
 ```

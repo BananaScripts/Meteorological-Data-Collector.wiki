@@ -32,10 +32,28 @@ Após a conclusão de uma tarefa, o código pode apresentar problemas após o me
  
 A branch main contém a versão estável mais atualizada do projeto. Após a realização de testes e a verificação da qualidade na branch development, as alterações são integradas à main por meio de um push.
 
-## 2- Criação de commits
+## 2- Criação de commits:
 
-## 3 - Rotas
+Cada commit deve referenciar a task que está relacionada ao requisito
+
+
+## 3 - Criação de Pull requests
+
+## 4 - Conclusão de uma task
+
+Após a conclusão de uma task, que foi definida como feita e correta, é preciso mudar o estado da tarefa que está na coluna In Progress para a coluna Done:
+![image](https://github.com/user-attachments/assets/9b7a8ace-fb1b-4063-982d-2d8bd0aa8d46)
+ 
+Também é necessário referenciar a tarefa com o pull request, deverá estar assim:
+
+![image](https://github.com/user-attachments/assets/923b0596-7181-4445-b64c-ff00a94a8c2b)
+
+
+
+## 5 - Testes 
+
+Onde ocorrem os testes
+
+## 5 - Rotas
 
 <a href="https://app.swaggerhub.com/apis-docs/KAUERIKI/Seth/1.0.0"> Documentação de rotas no swagger </a>
-
-## 4 - Criação de Pull requests

@@ -34,10 +34,13 @@ O que você encontrará em cada página da documentação:
 3 - Como rodar o projeto
 
 ### Documentação de Desenvolvimento
+1 - Padrão de criação das branches
+2 - Padrão de criação dos commits
+3 - Padrão de Pull Requests
+4 - Como os teste deverão ser feitos
+5 - Como marcar uma task como concluída
+6 - Rotas
 
-1 e 2 - Padrões utilizados ao longo do desenvolvimento do projeto, como branches, commits e pull requests
-<br>
-3 - Rotas
 
 ### Documentação de Devops
 

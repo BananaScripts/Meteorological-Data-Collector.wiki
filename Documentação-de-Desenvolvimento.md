@@ -1,9 +1,13 @@
 ## Fluxo do desenvolvimento da equipe
 
 1 - Criação das da branches
+<br>
 2 - Padrão de commit
+<br>
 3 - Criação do pull request
+<br>
 4 - Testes
+<br>
 5 - Marcação da task como concluída
 
 ## 1 - Criação das Branches

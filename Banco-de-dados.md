@@ -1,9 +1,51 @@
 ## 
 # Organização:
 
-Antes de qualquer coisa, é bom deixar claro que o Submodulo do Banco de Dados deve ser usado como uma parte do Backend, e não como um código independente.
+Antes de tudo, é importante deixar claro que o submodulo do Banco de Dados está configurado para funcionar de forma isolada, porém para a execução correta do sistema, ele deve ser carregado na raiz do Backend.
 
-Atualmente, o sistema conta com duas instâncias do serviço externo Supabase (https://supabase.com/), que serve como a ferramenta para fazer o Deploy. As instâncias são referentes ao banco de desenvolvimento e ao de produção, tendo cada um banco próprio. Alem disso, utilizamos a ORM Prisma para facilitar a comunicação entre os serviços do Backend com o Banco de dados. 
+## Organização Geral:
+
+De forma objetiva, o banco de dados está estruturado de forma que permita o versionamento para cada desenolvedor, contendo um padrão para a carga minima de dados e para os testes. Alem disso o sistema possui as funcionalidades que: reinicia o banco, que alimenta ele com uma carga minima e, por ultimo uma que testa o banco.
+
+Além disso, é importante destacar que o sistema conta com 5 instancias criadas no sistema externo Supabase (https://supabase.com/), onde estamos hospedando o banco de dados. Sendo elas: 
+* 1 para servir como Banco de Desenvolvimento de Produção 
+* 1 para servir como Banco de Desenvolvimento Padrão
+* 3 que servem para o versionamento de cada um dos deesenvolvedores (Douglas, Gabriel e Bruno)
+
+### Funcionalidades:
+ O sistema do Banco de Dados mantem uma base com 3 funcionalidades: reiniciar o banco, deletando tudo e reiniciando a contagem dos dados; inserir a carga minima de dados, que popula o banco de dados com uma quantidade minima de dados e a de testar o banco, que cria um dado para cada tabela e depois o deleta.
+
+### Comandos/ Scripts:
+
+Para inicar o Banco de Dados de forma padrão, execute o comando abaixo na raiz do código:
+* Esse comando inicia o esquema do Prisma e cria uma migration de forma local
+```
+npm run DB
+```
+
+Para reiniciar o Banco de Dados, execute o comando abaixo na raiz do código:
+* Esse comando reinicia a instancia do banco conectado, apagando os dados e reiniciando a contagem dos IDs
+```
+npm run DB:Restart
+```
+
+Para inserir uma Migration que já foi criada localmente no Banco, execute o comando abaixo na raiz do código:
+* Esse comando adiciona uma Migration criada localmente na instancia do Banco que esteja conectada
+```
+npm run DB:Deploy
+```
+
+Para iniciar os testes, execute o comando abaixo na raiz do código:
+* Esse comando testa todas as tabelas do banco de dados e não deixa nenhum vestígio
+```
+npm run Test:DB
+``` 
+
+### Arquivos Configuraveis:
+
+Dentre os arquivos que devem ser alterados para a execução correta do sistema, estão o .env e os arquivos da pasta Data Config.
+
+
 
 ***
 <br>

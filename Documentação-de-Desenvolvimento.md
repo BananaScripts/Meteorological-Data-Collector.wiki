@@ -33,6 +33,8 @@ feat/(nome_da_task_que_está_no_issues)
 fix/(nome_da_task_que_será_corrigida)
 ```
 
+Em caso de erro de teste na branch task em que está trabalhando o próprio desenvolvedor é responsável por arrumar ele.
+
 ### 1.2 - Branch development:
 
 Após a conclusão de uma tarefa é criado um pull request das branchs task para a development, e o código pode apresentar problemas após o merge das branchs. Para evitar isso, foi criada a branch development, que serve como uma versão instável do projeto. Nela, todos os testes unitários das branchs task são rodados novamente para garantir que o código adicionado das branch tasks não quebrem funcionalidades isoladas que estavam funcionando antes. Garantindo que as funcionalidades isoladas estejam funcionando.

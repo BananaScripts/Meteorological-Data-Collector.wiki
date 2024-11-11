@@ -70,12 +70,15 @@ quando é criado novas branchs é criado testes pra elas neste padrão:
 
 ```
 projeto-raiz/
-└── _tests_/
-    └── unit/
-        ├──  Fix-Sistema-de-Alerta/       #Nome da Branch
-        |   └── sistemaDeAlertaTest.ts    #Teste desta Branch
-        └── controller/
-            └── criarUsuario.ts              
+└── __tests__/
+    ├── unit/
+    │   ├── Fix-Sistema-de-Alerta/       # Nome da Branch
+    │   │   └── sistemaDeAlertaTest.ts   # Teste desta Branch
+    │   └── controller/
+    │       └── criarUsuario.ts
+    └── integration/
+        └── loginTest.ts                  # Exemplo de teste de integração
+            
             
 ```
 

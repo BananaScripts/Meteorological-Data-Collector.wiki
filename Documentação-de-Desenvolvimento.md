@@ -19,7 +19,7 @@ Task Branch | _Branch_ usada para desenvolver uma task, não é apenas uma branc
 
 ### 1.1 - Branch task:
 
-Uma criação de uma Branch task ocorre quando se inicia o desenvolvimento de um requisito. Quando se criar a branch da task específica, o nome será feat ou fix:
+Uma criação de uma Branch task ocorre quando se inicia o desenvolvimento ou correção de um requisito a partir da branch development. Quando se criar a branch da task específica, o nome será feat ou fix:
 
 * Feat quando o desenvolvimento da task é iniciado, portanto o padrão do nome da branch estabelecido para uma feature é:
 
@@ -35,11 +35,11 @@ fix/(nome_da_task_que_será_corrigida)
 
 ### 1.2 - Branch development:
 
-Após a conclusão de uma tarefa, o código pode apresentar problemas após o merge e os pull requests. Para evitar isso, foi criada a branch development, que serve como uma versão instável do projeto. Nela, são realizadas verificações para identificar e corrigir erros antes de integrar as alterações à branch main.
+Após a conclusão de uma tarefa é criado um pull request das branchs task para a development, e o código pode apresentar problemas após o merge das branchs. Para evitar isso, foi criada a branch development, que serve como uma versão instável do projeto. Nela, todos os testes unitários das branchs task são rodados novamente para garantir que o código adicionado das branch tasks não quebrem funcionalidades isoladas que estavam funcionando antes. Garantindo que as funcionalidades isoladas estejam funcionando.
 
 ### 1.3 - Branch main:
  
-A branch main contém a versão estável mais atualizada do projeto. Após a realização de testes e a verificação da qualidade na branch development, as alterações são integradas à main por meio de um push.
+A branch main contém a versão estável mais atualizada do projeto. Para a branch development chegar em um estado estável, é realizado testes de integração da branch development para main verificando se diferentes partes do projeto interagem corretamente entre si. Caso passe no teste de integração pode-se considerar o projeto como estável fazendo o merge da development para a main. Na main será realizado o deploy da aplicação.
 
 ## 2- Criação de commits:
 
@@ -64,9 +64,9 @@ closes #18 ou o título do pull request poderia ser #18
 
 ### 4.1 - Testes Unitários:
 
-A realização de testes de código é uma etapa fundamental para garantir a qualidade do projeto. Estabelecemos diretrizes específicas que devem ser seguidas durante a criação e execução dos testes. Cada desenvolvedor tem a responsabilidade de escrever os testes após a implementação de cada funcionalidade na própria branch da task, além de realizar a verificação manual do seu código para garantir que ele funcione corretamente e não interfira em outras partes do sistema.
+A realização de testes de código é uma etapa fundamental para garantir a qualidade do projeto. Estabelecemos diretrizes específicas que devem ser seguidas durante a criação e execução dos testes. Cada desenvolvedor tem a responsabilidade de escrever os testes para a funcionalidade na própria branch da task que está trabalhando, para verificar que seu código está funcionando corretamente.
 
-quando é criado novas branchs é criado testes pra elas neste padrão:
+Para desenvolver os testes unitários para branch task crie ela dentro de /_tests/unit/Nome_de_sua_branch_task/:
 
 ```
 projeto-raiz/

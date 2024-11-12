@@ -16,6 +16,32 @@ O objtivo deste projeto é desenvolver uma solução web que auxilie na coleta, 
 - Alunos do ensino médio
 - Público em geral
 
+### 1.3. Requisitos
+
+### Requisitos Funcionais
+
+| **ID** | **Requisitos Funcionais**                                                           | **Prioridade** |
+|--------|-------------------------------------------------------------------------------------|----------------|
+| 1      | Captação de dados das estações ao longo do tempo                                    | Alta           |
+| 2      | Montagem de uma estação meteorológica                                               | Alta           |
+| 3      | Gerenciamento das estações, parâmetros, alertas e usuários                          | Alta           |
+| 4      | Recepção de dados das estações meteorológicas                                       | Alta           |
+| 5      | Dashboards para visualização dos parâmetros meteorológicos                          | Média          |
+| 6      | Geração de alertas                                                                  | Média          |
+| 7      | Visualização dos alertas quando disparados                                          | Média          |
+| 8      | Tutorial para os alunos sobre o significado de cada parâmetro meteorológico         | Média          |
+| 9      | Cricação de conta para diferenciar ADM de Usuário                                   | Média          |
+
+### Requisitos Não Funcionais
+
+| **ID** | **Requisitos Não Funcionais**                                          |
+|--------|-----------------------------------------------------------------------|
+| 10      | Implementar CI/CD                                                     |
+| 11     | Instigar nos alunos do ensino médio o gosto pelo estudo através da aprendizagem baseada em problemas |
+| 12     | Documentação                                                          | 
+| 13     | Deploy automático                                                     |
+
+
 ## 2. Arquitetura do Sistema
 
 A arquitetura do sistema é dividida em três camadas principais: Backend, Sistema de Inventário e Frontend. Cada camada tem componentes específicos que trabalham em conjunto para fornecer a funcionalidade completa do sistema.

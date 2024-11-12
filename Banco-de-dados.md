@@ -144,7 +144,7 @@ Assim que houver uma nova alteração no schema do Prisma, é prciso rodar o com
 ***
 <br>
 
-## Conexões com as Instancias do Banco
+** Conexões com as Instancias do Banco**
 
 Para se conectar a qualquer instancia do Banco é necessário criar um arquivo .env na raiz do codigo, contendo as variaveis 'DATABASE_URL' e 'DIRECT_URL'
 O conteudo de ambas as variaveis deve ser o link de para se conectar ao Supabase, junto da senha necessária para a conexão.
@@ -168,7 +168,7 @@ DIRECT_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-us
 <br>
 
 
-## Como Rodar:
+ **Como Rodar:**
 
 > Podem haver variações, dependendo da instancia do Banco de dados deseja se conectar (Desenvolvimento, Produção e Individual)
 
@@ -176,7 +176,7 @@ De forma geral, é necessário:
 
 **Criar um arquivo .env na raiz do código, conforme os padrões acima**
 
-### Instalar as Dependencias
+**Instalar as Dependencias**
 
 Abrir o terminal na raiz do backend e digitar:
 

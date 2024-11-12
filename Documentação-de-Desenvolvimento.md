@@ -9,6 +9,8 @@
 4 - Testes
 <br>
 5 - Marcação da task como concluída
+<br>
+6 - Ambiente de desenvolvimento
 
 ## 1 - Criação das Branches
 Branch | Descrição |

@@ -14,10 +14,10 @@ Além disso, é importante destacar que o sistema conta com 5 instancias criadas
 * 1 para servir como Banco de Desenvolvimento Padrão
 * 3 que servem para o versionamento de cada um dos deesenvolvedores (Douglas, Gabriel e Bruno)
 
-### Funcionalidades:
+**Funcionalidades:**
  O sistema do Banco de Dados mantem uma base com 3 funcionalidades: reiniciar o banco, deletando tudo e reiniciando a contagem dos dados; inserir a carga minima de dados, que popula o banco de dados com uma quantidade minima de dados e a de testar o banco, que cria um dado para cada tabela e depois o deleta.
 
-### Comandos/ Scripts:
+**Comandos/ Scripts:**
 
 
 Para inicar o Banco de Dados de forma padrão, execute o comando abaixo na raiz do código:
@@ -46,8 +46,7 @@ Para iniciar os testes, execute o comando abaixo na raiz do código:
 ```
 npm run Test:DB
 ``` 
-
-### Arquivos Configuraveis:
+**Arquivos Configuraveis:**
 
 Dentre os arquivos que devem ser alterados para a execução correta do sistema, estão o .env e os arquivos da pasta 'DataConfig'.
 
@@ -61,19 +60,24 @@ Arquivos da pasta 'DataConfig'
 ***
 <br>
 
-## 1 - Organização de Branchs
+## 1 - Modelo de dados
 
-### 1.1 - Main
+## 2 - Dicionário de dados
+
+
+## 3 - Organização de Branchs
+
+### 3.1 - Main
 * Utilizada para armazenar uma versão estável do banco de Dados.
 
 Armazena o schema do prisma, os dados da carga minima e as Migrations que devem ir para o banco de Produção
 
-### 1.2 - Development
+### 3.2 - Development
 * Principal branch utilizada para o desenvolvimento, sempre deve servir como base para as branchs de Tasks
 
 Armazena o schema do prisma, os dados da carga minima e as Migrations que irão para o o banco de Desenvolvimento Padrão
 
-### 1.3 - Branchs de Tasks
+### 3.3 - Branchs de Tasks
 * Sempre que uma tarefa do Backend precisar alterar algo no esquema do Banco, o desenvolvedor deve criar uma branch referenciando a task baseada na Development.
 
 Armazena versões não testadas e em desenvolvimento do schema do Prisma, da carga minima e das Migrations que irão para a instancia do supabase do próprio desenolvedor
@@ -81,18 +85,18 @@ Armazena versões não testadas e em desenvolvimento do schema do Prisma, da car
 ***
 <br>
 
-## 2 - Pull Requests
+## 4 - Pull Requests
 
-### 2.1 - Na main:
+### 4.1 - Na main:
 * Quando uma entrega acabar, o banco estiver sido testado e puder ser inserido no Banco de Produção
 
-### 2.2 - Na Development:
+### 4.2 - Na Development:
 * Quando uma Task for concluída, baseada nos padrões do DOR e o Banco for Testado.
 
 ***
 <br>
 
-## 3 - Versionamento do Banco de Dados
+## 5 - Versionamento do Banco de Dados
 
 O versionamento do banco de dados é baseado nas Tasks da Sprint. Cada desenvolvedor, caso tenha uma task que necessite uma alteração no banco de dados deve: 
 1. Criar uma Branch no submodulo do Banco de Dados, com os mesmos padrões de Branchs e Commits do resto do sistema.
@@ -108,7 +112,7 @@ Ao seguir esses passos, considerando que cada desenolvedor tem uma instancia pr�
 ***
 <br>
 
-## 4 - Carga Mínima de Dados
+## 6 - Carga Mínima de Dados
 
 Tendo cada desenovlvedor a própria versão e instancia do Banco de dados, é necessário que a caraga minima a ser inserida seja condizente com a versão atual.
 
@@ -123,7 +127,7 @@ Para que haja esse versionamento dos dados, é necessário tambem que cada desen
 ***
 <br>
 
-## 5 - Migrations
+## 7 - Migrations
 
 Sempre que um desenvolvedor estiver na sua própria branch do Banco de dados, ele pode criar uma migration para atualizar o banco de dados. Porém, há um padrão de Migration a ser seguido, visando o melhor controle das diversas alterações que haverão no banco de dados.
 

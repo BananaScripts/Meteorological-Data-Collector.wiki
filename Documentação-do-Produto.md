@@ -16,30 +16,90 @@ O objtivo deste projeto é desenvolver uma solução web que auxilie na coleta, 
 - Alunos do ensino médio
 - Público em geral
 
-### 1.3. Requisitos
+### 1.3- Requisitos:
+***
 
-### Requisitos Funcionais
+#### Funcionais:
+Issues relacionadas com requisitos funcionais: [link](https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+Funcional%22)
 
-| **ID** | **Requisitos Funcionais**                                                           | **Prioridade** |
-|--------|-------------------------------------------------------------------------------------|----------------|
-| 1      | Captação de dados das estações ao longo do tempo                                    | Alta           |
-| 2      | Montagem de uma estação meteorológica                                               | Alta           |
-| 3      | Gerenciamento das estações, parâmetros, alertas e usuários                          | Alta           |
-| 4      | Recepção de dados das estações meteorológicas                                       | Alta           |
-| 5      | Dashboards para visualização dos parâmetros meteorológicos                          | Média          |
-| 6      | Geração de alertas                                                                  | Média          |
-| 7      | Visualização dos alertas quando disparados                                          | Média          |
-| 8      | Tutorial para os alunos sobre o significado de cada parâmetro meteorológico         | Média          |
-| 9      | Cricação de conta para diferenciar ADM de Usuário                                   | Média          |
+**1.3.1 - Requisito 1: Captação de dados das estações ao longo do tempo**
+<details>
+ <p>Prioridade: Alta</p>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+1%22">Link</a></p>
+</details>
 
-### Requisitos Não Funcionais
+**1.3.2 - Requisito 2: Montagem de uma estação meteorológica**
+<details>
+ <p>Prioridade: Alta</p>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+2%22">Link</a></p>
+</details>
 
-| **ID** | **Requisitos Não Funcionais**                                          |
-|--------|-----------------------------------------------------------------------|
-| 10      | Implementar CI/CD                                                     |
-| 11     | Instigar nos alunos do ensino médio o gosto pelo estudo através da aprendizagem baseada em problemas |
-| 12     | Documentação                                                          | 
-| 13     | Deploy automático                                                     |
+**1.3.3 - Requisito 3: Gerenciamento das estações, parâmetros, alertas e usuários**
+<details>
+ <p>Prioridade: Alta</p>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+3%22+">Link</a></p>
+</details>
+
+**1.3.4 - Requisito 4: Recepção de dados das estações meteorológicas**
+<details>
+ <p>Prioridade: Alta</p>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+4%22+">Link</a></p>
+</details>
+
+**1.3.5 - Requisito 5: Dashboards para visualização dos parâmetros meteorológicos**
+<details>
+ <p>Prioridade: Média</p>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+5%22+">Link</a></p>
+</details>
+
+**1.3.6 - Requisito 6: Geração de alertas**
+<details>
+ <p>Prioridade: Média</p>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+6%22+">Link</a></p>
+</details>
+
+**1.3.7 - Requisito 7: Visualização dos alertas quando disparados**
+<details>
+ <p>Prioridade: Média</p>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+label%3A%22Requisito+7%22+is%3Aclosed+">Link</a></p>
+</details>
+
+**1.3.8 - Requisito 8: Tutorial para os alunos sobre o significado de cada parâmetro meteorológico**
+<details>
+ <p>Prioridade: Média</p>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+label%3A%22Requisito+8%22+is%3Aclosed+">Link</a></p>
+</details>
+
+**1.3.9 - Requisito 9: Criação de conta para diferenciar ADM de Usuário**
+<details>
+ <p>Prioridade: Média</p>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+label%3A%22Requisito+9%22+is%3Aclosed+">Link</a></p>
+</details>
+
+***
+
+#### Não funcionais:
+Issues relacionadas com requisitos não funcionais: [link](https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+N%C3%A3o+Funcional%22)
+
+**1.3.1 - Requisito 10: Implementar CI/CD**
+<details>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+10%22">Link</a></p>
+</details>
+
+**1.3.2 - Requisito 11: Instigar nos alunos do ensino médio o gosto pelo estudo através da aprendizagem baseada em problemas**
+<details>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+11%22+">Link</a></p>
+</details>
+
+**1.3.3 - Requisito 12: Documentação**
+<details>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+12%22+">Link</a></p>
+</details>
+
+**1.3.4 - Requisito 13: Deploy automático**
+<details>
+ <p>Issues relacionadas ao requisito: <a href="https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+13%22+">Link</a></p>
+</details>
 
 
 ## 2. Arquitetura do Sistema

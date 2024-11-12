@@ -25,13 +25,6 @@ O objetivo principal deste documento é garantir que você tenha uma compreensã
 
 O que você encontrará em cada página da documentação:
 
-### Configuração de Ambiente: 
-
-1 - Softwares que precisarão ser instalados para rodar o projeto
-<br>
-2 - Dependências utilizadas
-<br>
-3 - Como rodar o projeto
 
 ### Documentação de Desenvolvimento
 <br>
@@ -45,7 +38,9 @@ O que você encontrará em cada página da documentação:
 <br>
 5 - Como marcar uma task como concluída
 <br>
-6 - Rotas
+6 - Ambiente de desenvolvimento
+<br>
+7 - Rotas
 
 
 ### Documentação de Devops

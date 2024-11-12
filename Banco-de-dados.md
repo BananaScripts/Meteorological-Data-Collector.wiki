@@ -1,10 +1,3 @@
-## 
-# Organização:
-
-* Ultima validação do professor: N/A
-
-Antes de tudo, é importante deixar claro que o submodulo do Banco de Dados está configurado para funcionar de forma isolada, porém para a execução correta do sistema, ele deve ser carregado na raiz do Backend.
-
 ## Organização Geral:
 
 De forma objetiva, o banco de dados está estruturado de forma que permita o versionamento para cada desenolvedor, contendo um padrão para a carga minima de dados e para os testes. Alem disso o sistema possui as funcionalidades que: reinicia o banco, que alimenta ele com uma carga minima e, por ultimo uma que testa o banco.

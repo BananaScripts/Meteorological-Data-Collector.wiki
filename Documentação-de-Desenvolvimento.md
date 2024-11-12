@@ -98,15 +98,9 @@ Também é necessário referenciar a tarefa com o pull request, deverá estar as
 
 ![image](https://github.com/user-attachments/assets/923b0596-7181-4445-b64c-ff00a94a8c2b)
 
+## 6 - Configuração do Ambiente de Desenvolvimento
 
-## 6 - Rotas
-Todas as rotas estão documentadas no swagger, aqui está o link:
-
-<a href="https://app.swaggerhub.com/apis-docs/KAUERIKI/Seth/1.0.0"> Documentação de rotas no swagger </a>
-
-## 7 - Configuração do Ambiente de Desenvolvimento
-
- ## 1 - Softwares Necessários
+ **- Softwares Necessários**
 É necessário ter instalado na sua máquina as seguintes tecnologias:
 
 | Tecnologia      | Versão            |
@@ -116,7 +110,7 @@ Todas as rotas estão documentadas no swagger, aqui está o link:
 | Prisma           | 5.16 ou superior   |
 | NPM ou Yarn      | 10.8 ou superior   |
 
-## 2 - Dependências
+ **- Dependências**
 
  Front-end
 
@@ -132,7 +126,7 @@ Todas as rotas estão documentadas no swagger, aqui está o link:
 ---
 
 
-## 3 - Como Rodar o Projeto
+### 6.1 - Como Rodar o Projeto
 
 **Baixar os Arquivos dos Repositórios**
 
@@ -158,7 +152,7 @@ Após isso, basta extrair os arquivos em pastas separadas.
 
 <span id="frontend">
 
-## 3.1 Frontend
+### 6.2 Frontend
 
  Instalar Dependências do Projeto
 Use o seguinte comando na raiz do projeto:
@@ -178,7 +172,7 @@ A aplicação será hospedada localmente na porta 3000 ou 3001.
 
 ---
 
-## 3.2 - Backend
+### 6.3 - Backend
 
 **Como Rodar o Backend Localmente**
 
@@ -237,7 +231,7 @@ npm run dev:Simulator    # Para o serviço Simulator
 ---
 
 
-## 3.4 - Banco de Dados
+### 6.4 - Banco de Dados
 
 > Podem haver variações, dependendo da instancia do Banco de dados deseja se conectar (Desenvolvimento, Produção, e as individuais)
 
@@ -258,7 +252,7 @@ Abra um terminal na raiz do Backend, digite:
 npm run DB
 ```
 
-## 3.5 - Padrão de Migration
+### 6.5 - Padrão de Migration
 1. Data com dia e Mês
 
 2. Versão do Banco (Task)
@@ -271,3 +265,7 @@ npm run DB
 
 Assim que houver uma nova alteração no schema do Prisma, é prciso rodar o comando 'npm run DB:Deploy', alem do commit, para que a alteração seja aplicada na instancia própria do Banco.
 
+## 7 - Rotas
+Todas as rotas estão documentadas no swagger, aqui está o link:
+
+<a href="https://app.swaggerhub.com/apis-docs/KAUERIKI/Seth/1.0.0"> Documentação de rotas no swagger </a>

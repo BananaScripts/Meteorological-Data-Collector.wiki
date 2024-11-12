@@ -125,9 +125,20 @@ Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
 <li><b>Update: </b> Para atualização de código</li> 
 
 ### 2.4 - Padrão do <i>pull request</i>:
-Os padrões definidos para os pull requests são simples, basta comentar close ou fix e o número da task ou colocar o número da task no nome do pull request, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18 ou nome do pull request # 18.
+Os padrões definidos para os _pull requests_ são simples, basta comentar _close_ ou _fix_ e o número da _task_ ou colocar o número da _task_ no nome do _pull request_, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18 ou nome do pull request # 18.
 
-### 2.5 - Exceções
+### 2.5 - Padrão de criação de _issue/task_:
+
+#### 2.5.1 Labels:
+Para separar as _issues/tasks_ por requisito e _sprint_, foram criadas etiquetas que organizam e facilitam o rastreamento dos requisitos, informando qual requisito a _task_ cumpre e qual sprint ela pertence. [Link para as etiquetas](https://github.com/BananaScripts/Meteorological-Data-Collector/labels).
+
+#### 2.5.2 _Pull request_ referenciado na _task_:
+Para toda _issue/task_ tem um _PR_ referenciado, assim é possível saber em quais _branchs_ foram usadas para o desenvolvimento da _issue/task_ em questão.
+
+#### 2.5.3 Descrição:
+Toda _issue/task_ deve ter uma descrição que fique claro o que deve ser desenvolvido.
+
+### 2.6 - Exceções
 Foi definido que para **pequenas** correções de código para suportar um PR ou resolver conflitos, não é obrigatório seguir o padrão de _branch_ e _commits_ referenciados, caso a alteração seja grande, é obrigatório seguir os padrões.
 
 ## 3 - Testes

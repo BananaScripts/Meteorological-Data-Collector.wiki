@@ -21,12 +21,12 @@ O objetivo principal deste documento é garantir que você tenha uma compreensã
 - Definir o processo de deploy para os ambientes de produção e homologação.
 - Detalhar os testes e as estratégias de qualidade que garantem a confiabilidade do sistema.
 
-## Sumário
+## Sumário:
 
 O que você encontrará em cada página da documentação:
 
 
-### Documentação de Desenvolvimento
+### - Documentação de Desenvolvimento
 <br>
 1 - Padrão de criação das branches
 <br>
@@ -43,7 +43,7 @@ O que você encontrará em cada página da documentação:
 7 - Rotas
 
 
-### Documentação de Devops
+### - Documentação de Devops
 
 - Ferramentas utilizadas para cada área de Devops
 - Ciclo de Devops realizado pela equipe
@@ -58,7 +58,7 @@ O que você encontrará em cada página da documentação:
 <br>
 4 - Como o usuário(seja administrador ou visualisador) utilizará o sistema
 
-### Banco de Dados
+### - Banco de Dados
 
 1 - Organização das branchs do submódulo de Banco de Dados
 <br>

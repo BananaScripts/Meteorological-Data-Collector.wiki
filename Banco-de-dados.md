@@ -184,7 +184,7 @@ Abrir o terminal na raiz do backend e digitar:
 npm install
 ```
 
-### Inciar conexão com o Banco 
+**Inciar conexão com o Banco** 
 
 No mesmo terminal usado para instalar as dependências, digite:
 ```

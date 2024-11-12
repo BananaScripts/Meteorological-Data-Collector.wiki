@@ -152,7 +152,7 @@ Após isso, basta extrair os arquivos em pastas separadas.
 
 <span id="frontend">
 
-### 6.2 Frontend
+### 6.2 - Frontend
 
  Instalar Dependências do Projeto
 Use o seguinte comando na raiz do projeto:

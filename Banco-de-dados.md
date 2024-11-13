@@ -55,8 +55,19 @@ Arquivos da pasta 'DataConfig'
 
 ## 1 - Modelo de dados
 
+![Imagem_ModeloLógico_BD](https://github.com/BananaScripts/Meteorological-Data-Collector/blob/main/Docs/Images/ModeloBD_API-Kickoff.png)
+
+*Ultima atualização do Modelo Lógico: 13/11/2024
+
+***
+<br>
+
 ## 2 - Dicionário de dados
 
+
+
+***
+<br>
 
 ## 3 - Organização de Branchs
 
@@ -206,13 +217,3 @@ No mesmo terminal usado para instalar as dependências, digite:
 npm run DB
 ```
 
-
-# Modelo Lógico
-
-<br>
-
-![Imagem_ModeloLógico_BD](https://github.com/BananaScripts/Meteorological-Data-Collector/blob/main/Docs/Images/ModeloBD_API-Kickoff.png)
-
-*Ultima atualização do Modelo Lógico: 13/11/2024
-
-<br>

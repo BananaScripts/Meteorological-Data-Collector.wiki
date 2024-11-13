@@ -13,6 +13,8 @@
 6 - Marcação da task como concluída
 <br>
 7 - Ambiente de desenvolvimento
+<br>
+8 - Rotas
 
 ### 1.1 - Padrão de criação de _issue/task_:
 

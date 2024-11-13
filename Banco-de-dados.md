@@ -172,7 +172,7 @@ DIRECT_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-us
 ```
 
 * .env Para conectar a instancia do desenvolvedor Bruno
-````
+```
 DATABASE_URL="postgresql://postgres.rnessveevunwpqrvqmmg:fatec123:):(@aws-0-sa-east-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
 DIRECT_URL="postgresql://postgres.rnessveevunwpqrvqmmgfatec123:):(@aws-0-sa-east-1.pooler.supabase.com:5432/postgres"
 ```

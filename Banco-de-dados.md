@@ -160,6 +160,24 @@ DATABASE_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-
 DIRECT_URL="postgresql://postgres.otkrzedzgbwgywqjrgwq:codeApiSeth%2301@aws-0-us-west-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
 ```
 
+* .env Para conectar a instancia do desenvolvedor Bruno
+````
+DATABASE_URL="postgresql://postgres.rnessveevunwpqrvqmmg:fatec123:):(@aws-0-sa-east-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
+DIRECT_URL="postgresql://postgres.rnessveevunwpqrvqmmgfatec123:):(@aws-0-sa-east-1.pooler.supabase.com:5432/postgres"
+```
+
+* .env Para conectar a instancia do desenvolvedor Douglas
+```
+DATABASE_URL="postgresql://postgres.pykxcphyaqiyqzrongll:fatec123:):(@aws-0-sa-east-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
+DIRECT_URL="postgresql://postgres.pykxcphyaqiyqzrongll:fatec123:):(@aws-0-sa-east-1.pooler.supabase.com:5432/postgres"
+```
+
+* .env Para conectar a instancia do desenvolvedor Gabriel
+```
+DATABASE_URL="postgresql://postgres.hnhuplipfxckuvwxdddq:qDll82w0IR2wLlpW@aws-0-us-west-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
+DIRECT_URL="postgresql://postgres.hnhuplipfxckuvwxdddq:qDll82w0IR2wLlpW@aws-0-us-west-1.pooler.supabase.com:5432/postgres"
+```
+
 
 ***
 <br>

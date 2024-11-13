@@ -18,16 +18,16 @@
 
 ## 1 - Padrão de criação de _issue/task_:
 
-**1.1 Labels:**
+### 1.1 Labels:
 Para separar as _issues/tasks_ por requisito e _sprint_, foram criadas etiquetas que organizam e facilitam o rastreamento dos requisitos, informando qual requisito a _task_ cumpre e qual sprint ela pertence. [Link para as etiquetas](https://github.com/BananaScripts/Meteorological-Data-Collector/labels).
 
-**1.2 _Pull request_ referenciado na _task_:**
+### 1.2 _Pull request_ referenciado na _task_:**
 Para toda _issue/task_ tem um _PR_ referenciado, assim é possível saber em quais _branchs_ foram usadas para o desenvolvimento da _issue/task_ em questão.
 
-**1.3 Descrição:**
+### 1.3 Descrição:**
 Toda _issue/task_ deve ter uma descrição que fique claro o que deve ser desenvolvido.
 
-### 1.2 - Exceções
+### 1.4 - Exceções
 Foi definido que para **pequenas** correções de código para suportar um PR ou resolver conflitos, não é obrigatório seguir o padrão de _branch_ e _commits_ referenciados, caso a alteração seja grande, é obrigatório seguir os padrões.
 
 

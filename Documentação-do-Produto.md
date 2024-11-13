@@ -41,6 +41,24 @@ O objtivo deste projeto é desenvolver uma solução web que auxilie na coleta, 
 | 12     | Documentação                                                          | 
 | 13     | Deploy automático                                                     |
 
+### 1.4 Product Backlog
+
+| **Requisito** | **ID** | **Item**                                                                                               | **Prioridade** |
+|---------------|--------|--------------------------------------------------------------------------------------------------------|----------------|
+| 3             | 1      | Gerenciamento completo das estações: cadastro, listagem, edição, exclusão e visualização               | Alta           |
+| 3             | 2      | Gerenciamento de parâmetros monitorados: definição, listagem, edição, exclusão e visualização          | Alta           |
+| 3             | 3      | Gerenciamento de usuários: cadastro, listagem, edição, exclusão e visualização                         | Alta           |
+| 6             | 4      | Gerenciamento de alertas: definição de condições, visualização e histórico, com opções de exclusão e edição | Alta           |
+| 4             | 5      | Implementação do banco de dados relacional para armazenar dados de estações, parâmetros e alertas      | Alta           |
+| 5             | 6      | Dashboards interativos para visualização de dados coletados                                            | Média          |
+| 1             | 7      | Processamento de dados: recepção automática das estações e organização dos dados recebidos             | Média          |
+| 7             | 8      | Sistema de notificações automáticas para alertas, com registro no histórico                            | Média          |
+| 8             | 9      | Montagem física e operacional de uma estação meteorológica                                             | Média          |
+| 12            | 10     | Deploy do sistema e banco de dados na web                                                              | Média          |
+| 3             | 11     | Sistema de autenticação e controle de acesso de usuários                                              | Média          |
+| 2             | 12     | Funcionalidades educativas: textos explicativos e visuais sobre o significado dos parâmetros          | Baixa          |
+
+
 ## 2. Arquitetura do Sistema
 
 A arquitetura do sistema é dividida em três camadas principais: Backend, Sistema de Inventário e Frontend. Cada camada tem componentes específicos que trabalham em conjunto para fornecer a funcionalidade completa do sistema.

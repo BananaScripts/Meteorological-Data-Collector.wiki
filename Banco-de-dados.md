@@ -64,7 +64,15 @@ Arquivos da pasta 'DataConfig'
 
 ## 2 - Dicionário de dados
 
-
+Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
+----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
+ |  |  |  |  |  |
+ |  |  |  |  |  |
+ |  |  |  |  |  |
+ |  |  |  
+ |  |  | 
+ |  |  | 
+ |  |  |
 
 ***
 <br>

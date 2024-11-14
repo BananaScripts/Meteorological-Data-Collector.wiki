@@ -64,15 +64,75 @@ Arquivos da pasta 'DataConfig'
 
 ## 2 - Dicionário de dados
 
+
+### Tabela de Usuários
+
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
- |  |  |  |  |  |
- |  |  |  |  |  |
- |  |  |  |  |  |
- |  |  |  
- |  |  | 
- |  |  | 
- |  |  |
+Nome | nome | Varchar/ String | Nome do usuário cadastrado | String(*) | Não |
+Data de nascimento | dataNascimento | Varchar/ String | Data do nascimento para contagem da idade | String(xx-xx-xxxx) | Não |
+CPF | cpf | Varchar/ String  | Cpf para indentificação do usuário | String(xxxxxxxxx-xx) | Não |
+E-mail | email | Varchar/ String  | E-mail para contato com o usuário | String(*) | Não |
+Senha | senha | Varchar/ String  | Senha para fazer o login | String(*) | Não |
+
+
+### Tabela de Estações
+
+Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
+----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
+Indentificação da estação | macAdress | Varchar/ String | Número único para indentificar a estação meteorológica no sistema | String(*) | Não |
+Nome da estação | nome | Varchar/ String | Nome da estação, dado pelo usuário | String(*) | Não |
+Cidade onde está | cidade | Varchar/ String | Cidade onde a estação está localizada, ou seja, o endereço | String(*) | Sim |
+Estado onde está | estado | Varchar/ String | Estado onde a estação está localizada, ou seja, o endereço | String(*) | Sim |
+Número do local | numero | Number/ Int | Número do local, ou seja, o endereço  | Int(4) | Sim |
+CEP | cep | Varchar/ String | CEP de onde a estação está, ou seja, o endereço | String(*) | Não |
+
+
+### Tabela de Tipo de Parametro
+
+Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
+----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
+Nome | nome | Varchar/ String | Nome do Tipo do Parametro | String(*) | Não |
+Fator | fator | Varchar/ String | Valor usado no calculo dos dados das estações | Int(*) | Não |
+Offset da estação | offset | Varchar/ String | Valor usado para correção dos dados enviados pela estação | Int(*) | Sim |
+Unidade de medida | unidadeMedida | Varchar/ String | Unidade de Medida que é contabilizada | Celcius, Fahrenheit, Kelvin, m/s, kg/s, g/m3/ kg/m3, etc | Não |
+Json | json | Varchar/ String | Valor que é recebido pela estação, usado para fazer o tratamento dos dados | String(*) | Não |
+
+
+### Tabela de Parametros
+
+Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
+----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
+Código da estação | cod_estacao | Number/ Int | ID referente a estação que possui tal parametro | Int(4) | Não |
+Código do tipo de parametro | cod_tipoParametro | Number/ Int | ID do parametro que pertence a essa estação | Int(4) | Não |
+
+
+### Tabela de Dados
+
+Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
+----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
+Código do parametro | cod_parametro | Number/ Int | ID referente ao parametro que recebeu o dado | Int(4) | Não |
+Valor do dado | valor | Number/ Int | Dado recebido da estação meteorológica | Int(*) | Não |
+Unixtime do dado | unixtime | Number/ Int | Unidade de tempo de quando o dado foi coletado pela estação meteorológica | Int(*) | Não |
+
+
+### Tabela de Alarmes
+
+Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
+----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
+Nome do alarme | nome | Varchar/ String | Nome do alarme, definido pelo usuário | String(*) | Não |
+Valor alvo do alarme | valor | Varchar/ String | Valor que precisa ser atingido para acionar o alarme | String(*) | Não |
+Condição do alarme | condicao | Varchar/ String | Condição que o alarme possui | "Igual a", "Menor que", "Maior que", "Maior ou Igual a", "Menor ou Igual a" | Não |
+Código do parametro | cod_parametro | Number/ Int | ID do parametro que está relacionado ao alarme | Int(4) | Não |
+
+### Tabela de Histórico dos Alarmes
+
+Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
+----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
+Código do alarme | cod_alarme | Number/ Int | ID referente ao alarme acionado | Int(4) | Não |
+Valor atingido | valor | Varchar/ String | Valor que o parametro atingiu, que levou a acionar o alarme | String(*) | Sim |
+Unixtime do Alarme | unixtime | Number/ Int | Unidade de tempo que registra o momento em que o alarme foi acionado | Int(*) | Não |
+
 
 ***
 <br>

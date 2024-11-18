@@ -155,5 +155,28 @@ A versão estável do projeto é mantida na branch main. Após a execução e va
 
 O deploy (ou implantação) é a etapa do processo de DevOps em que o software é disponibilizado para uso em ambientes de produção. Essa fase é crucial, pois envolve a transferência das mudanças feitas no código para um ambiente acessível aos usuários finais.
 
+## 7 - Workflow
+
+Workflow é uma sequência de tarefas ou etapas automatizadas que são executadas automaticamente em resposta a um evento no repositório. O propósito do workflow é automatizar processos como testes, build e deploy.
+
+## 7.1 Porque e para o que usá-los:
+
+***7.1.1 Porque:***
+* Automação: Automatiza tarefas repetitivas como testes, builds e deploys, economizando tempo e esforço manual.
+* Consistência: Garante que processos sejam realizados de forma consistente, sempre com os mesmos parâmetros e condições.
+* Integração contínua: Facilita a integração contínua (CI) e a entrega contínua (CD), permitindo testes automáticos e deploys após cada alteração no código.
+* Eficiência: Reduz o risco de erro humano, como esquecimentos ou inconsistências na execução de tarefas.
+
+***7.1.2 Para o que:***
+* Testes automáticos: Executar testes de unidade, integração ou outros sempre que houver alterações no código.
+* Build/Compilação: Automatizar o processo de build de software, incluindo compilação e geração de artefatos.
+* Deploy: Realizar o deploy automático de aplicações para ambientes de produção ou staging após a aprovação.
+* Análise de código: Integrar ferramentas de análise estática de código para verificar problemas de qualidade ou segurança.
+* Notificações: Enviar alertas ou relatórios de status (sucesso ou falha) de builds ou testes.
+
+## 7.2 Workflow da equipe
+
+
+
 <br/>
 

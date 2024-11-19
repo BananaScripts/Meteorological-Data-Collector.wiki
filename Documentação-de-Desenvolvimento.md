@@ -1,28 +1,22 @@
 ## Fluxo do desenvolvimento da equipe
 
-<p>
-     <a href="#tasks">1 - Criação das tasks</a>
+1 - Criação das tasks
 <br>
-     <a href="branch">2 - Criação das branches</a>
+2 - Criação das branches
 <br>
-     <a href="#commit">3 - Padrão de commit</a>
+3 - Padrão de commit
 <br>
-     <a href="#pr">4 - Criação do pull request</a>
+4 - Criação do pull request
 <br>
-     <a href="#testes">5 - Testes</a>
+5 - Testes
 <br>
-     <a href="#conclusao">6 - Marcação da task como concluída</a>
+6 - Marcação da task como concluída
 <br>
-     <a href="#ambiente">7 - Ambiente de desenvolvimento</a>
+7 - Ambiente de desenvolvimento
 <br>
-     <a href="#rotas">8 - Rotas</a> 
-</p>
-
+8 - Rotas
 <br>
 
-
-
-<span id="tasks">
 
 ## 1 - Padrão de criação de _issue/task_:
 
@@ -38,8 +32,6 @@ Toda _issue/task_ deve ter uma descrição que fique claro o que deve ser desenv
 ### 1.4 - Exceções
 Foi definido que para **pequenas** correções de código para suportar um PR ou resolver conflitos, não é obrigatório seguir o padrão de _branch_ e _commits_ referenciados, caso a alteração seja grande, é obrigatório seguir os padrões.
 
-
-<span id="branch">
 
 ## 2 - Criação das Branches
 Branch | Descrição |
@@ -74,8 +66,6 @@ Após a conclusão de uma tarefa é criado um pull request das branchs task para
  
 A branch main contém a versão estável mais atualizada do projeto. Para a branch development chegar em um estado estável, é realizado testes de integração da branch development para main verificando se diferentes partes do projeto interagem corretamente entre si. Caso passe no teste de integração pode-se considerar o projeto como estável fazendo o merge da development para a main. Na main será realizado o deploy da aplicação.
 
-<span id="commit">
-
 ## 3- Criação de commits:
 
 Os padrões de <i>commits</i> a seguir são aplicados no desenvolvimento ou correção de uma de uma parte do sistema, sempre fazendo referência à uma task do projeto. <br/>
@@ -87,16 +77,12 @@ Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
 <li><b>Fix: </b>Para correção de algo no código;</li>
 <li><b>Update: </b> Para atualização de código</li> 
 
-<span id="pr">
-
 ## 4 - Criação de Pull requests:
 
 Os padrões para a criação de pull requests são simples: basta incluir o comando "close" ou "fix" seguido do número da task, ou ainda adicionar o número da task no título do pull request, com isso, quando uma task é mudada para done, será referenciado esse número, melhorando a organização do desenvolvimento. Dessa forma, a descrição de um PR ficaria assim: 
 ```
 closes #18 ou o título do pull request poderia ser #18
 ```
-
-<span id="testes">
 
 ## 5 - Testes 
 
@@ -123,10 +109,7 @@ projeto-raiz/
 
 ### 5.2 - Testes de integração:
 
-É um arquivo que verifica se ocorreu algum erro após a integração, ele se localiza na pasta Git do projeto e é feito automaticamente.
-
-
-<span id="conclusao">
+É um arquivo que verifica se ocorreu algum erro após a integração, ele se localiza na pasta Git do projeto e é feito automaticamente
 
 ## 6- Conclusão de uma task
 
@@ -137,7 +120,6 @@ Também é necessário referenciar a tarefa com o pull request, deverá estar as
 
 ![image](https://github.com/user-attachments/assets/923b0596-7181-4445-b64c-ff00a94a8c2b)
 
-<span id="ambiente">
 
 ## 7 - Configuração do Ambiente de Desenvolvimento
 
@@ -305,8 +287,6 @@ npm run DB
 **Exemplo: 07.11_Versionamento.do.Banco_Douglas_03**
 
 Assim que houver uma nova alteração no schema do Prisma, é prciso rodar o comando 'npm run DB:Deploy', alem do commit, para que a alteração seja aplicada na instancia própria do Banco.
-
-<span id="rotas">
 
 ## 8 - Rotas
 Todas as rotas estão documentadas no swagger, aqui está o link:

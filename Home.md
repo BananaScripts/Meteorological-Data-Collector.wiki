@@ -26,20 +26,21 @@ O que você encontrará em cada página da documentação:
 
 
 ### - Documentação de Desenvolvimento
+1 - Criação das tasks
 <br>
-1 - Padrão de criação das branches
+2 - Criação das branches
 <br>
-2 - Padrão de criação dos commits
+3 - Padrão de commit
 <br>
-3 - Padrão de Pull Requests
+4 - Criação do pull request
 <br>
-4 - Como os teste deverão ser feitos
+5 - Testes
 <br>
-5 - Como marcar uma task como concluída
+6 - Marcação da task como concluída
 <br>
-6 - Ambiente de desenvolvimento
+7 - Ambiente de desenvolvimento
 <br>
-7 - Rotas
+8 - Rotas
 
 
 ### - Documentação de Devops

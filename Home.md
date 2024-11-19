@@ -60,13 +60,19 @@ O que você encontrará em cada página da documentação:
 
 ### - Banco de Dados
 
-1 - Organização das branchs do submódulo de Banco de Dados
+1 - Modelo de dados
 <br>
-2 - Padrão de pull requests do Banco de Dados
+2 - Dicionário de dados
 <br>
-3 - Versionamento de Banco de Dados
+3 - Organização das branchs 
 <br>
-4 - Carga mínima permitida
+4 - Pull requests
+<br>
+5 - Versionamento do banco
+<br>
+6 - Carga mínima permitida
+<br>
+7 - Migrations
 
 
 

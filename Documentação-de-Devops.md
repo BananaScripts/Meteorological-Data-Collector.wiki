@@ -4,7 +4,7 @@
 -------------------------|----------------|
 Testes | Jest |
 Entrega Contínua | GitHub Actions | 
-Deploy | Nome da ferramenta |
+Deploy | Docker, Google Cloud |
 
 
 <img width="350" alt="devops" src="https://github.com/user-attachments/assets/68397b0c-530e-475d-b51b-1e4e28ca94fa">

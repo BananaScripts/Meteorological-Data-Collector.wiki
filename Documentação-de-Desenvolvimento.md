@@ -96,10 +96,11 @@ Para desenvolver os testes unitários para branch task crie ela dentro de /_test
 projeto-raiz/
 └── __tests__/
     ├── unit/
-    │   ├── Fix-Sistema-de-Alerta/       # Nome da Branch
-    │   │   └── sistemaDeAlertaTest.ts   # Teste desta Branch
-    │   └── controller/
-    │       └── criarUsuario.ts
+    |   └── tasks
+    │       └── Fix-Sistema-de-Alerta/       # Nome da Branch
+    │           └── sistemaDeAlertaTest.ts   # Teste desta Branch
+    │  
+    │       
     └── integration/
         └── loginTest.ts                  # Exemplo de teste de integração
             

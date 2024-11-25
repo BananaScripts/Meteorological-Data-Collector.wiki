@@ -1,8 +1,10 @@
 ## Organização Geral:
 
+* Ferramentas: PostgreSQL, Supabase e Prisma (ORM)
+
 De forma objetiva, o banco de dados está estruturado de forma que permita o versionamento para cada desenolvedor, contendo um padrão para a carga minima de dados e para os testes. Alem disso o sistema possui as funcionalidades que: reinicia o banco, que alimenta ele com uma carga minima e, por ultimo uma que testa o banco.
 
-Além disso, é importante destacar que o sistema conta com 5 instancias criadas no sistema externo Supabase (https://supabase.com/), onde estamos hospedando o banco de dados. Sendo elas: 
+Além disso, é importante destacar que o sistema, usando PostgreSQL, conta com 5 instancias criadas no sistema externo Supabase (https://supabase.com/), onde estamos hospedando o banco de dados. Sendo elas: 
 * 1 para servir como Banco de Desenvolvimento de Produção 
 * 1 para servir como Banco de Desenvolvimento Padrão
 * 3 que servem para o versionamento de cada um dos deesenvolvedores (Douglas, Gabriel e Bruno)

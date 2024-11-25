@@ -145,54 +145,50 @@ Os padrões definidos para os _pull requests_ são simples, basta comentar _clos
 
 ## 4 - Testes
 
-### 4.1 - Testes Unitários
-
-**Introdução**
+### 4.1 - Testes Unitários:
 
 Para um sistema como o nosso, é preciso garantir ao cliente que todas as funcionalidades operam como esperado e estão prontas para serem usadas pelo usuário final. Portanto é necessário que cada funcionalidade tenha no mínimo um teste, e posteriormente haja testes que envolvam mais que uma funcionalidade, também chamados de testes unitários e testes de integração. 
 
-Portanto, abaixo definimos alguns padrões e requisitos que os testes devem seguir.
-
-**Metodologia e Ferramentas**
-
-Por conta do nosso sistema utilizar Typescript em toda a sua estrutura, optamos por utilizar a ferramenta Jest para que pudessemos testar nosso produto.
-
-Além disso, utilizamos também a metodologia TDD (Test-Driven Development), que consiste em desenvolver um Teste antes da funcionalidade em si, e ir aperfeiçoando o código junto do teste. Garantindo assim, maior garantia sobre o produto final.
+Cada desenvolvedor tem a responsabilidade de escrever os testes para a funcionalidade na própria branch da task que está trabalhando, para verificar que seu código está funcionando corretamente.
 
 
-**Padrões dos Testes**
+#### Padrão e Ferramentas
 
-Como equipe, definimos diversos padrões que devem ser seguidos pelos desenvolvedores para garantir qualidade ao sistema. 
+Por conta do nosso sistema utilizar Typescript em toda a sua estrutura, optamos por utilizar a ferramenta Jest para que pudéssemos testar nosso produto.
 
-** Como criar seu teste (Antes de desenvolver a funcionalidade)**
+Como padrão, definimos que o desenvolvedor é responsavel por criar o teste depois de ter feito o código, para garantir a qualidade do sistema.
 
-1. Vá até a raiz do projeto e procure a pasta "__tests__".
-2. Entre na pasta "__tests__", entre na pasta "units" e crie uma nova pasta com o nome da sua branch.
-3. Com a pasta criada, crie no mínimo um arquivo referente a funcionalidade a ser testada com .test.tsx no final. Exemplo abaixo.
-4. Com o teste criado, passe a desenvolver a funcionalidade de forma que o teste possa retornar um resultado positivo.
-5. Quando o teste tiver um resultado positivo, veja se não não é necessário refazer o teste e repetir o ciclo.
-6. Caso a funcionalidade tenha atingido a qualidade esperada, teste localmente todos os testes, para evitar qualquer problema futuro.
-7. Por fim, quando fizer o Pull Request para a branch development, verifique se todos os testes correrão como esperado antes de liberar o merge.
 
-* Exemplo de organização das pastas abaixo:
+Para desenvolver os testes unitários para branch task crie ela dentro de /_tests/unit/Nome_de_sua_branch_task/:
 
-Raiz  -> __tests__ -> units -> Feat/Resposta-Visual-dos-alerta -> AlertAlarm.test.ts
+```
+projeto-raiz/
+└── __tests__/
+    ├── unit/
+    |   └── tasks
+    │       └── Fix-Sistema-de-Alerta/       # Nome da Branch
+    │           └── sistemaDeAlertaTest.ts   # Teste desta Branch
+    │  
+    │       
+    └── integration/
+        └── loginTest.ts                  # Exemplo de teste de integração
+            
+            
+```
+
+
+#### Ambiente de Teste
+
+Os testes passam pro 3 estágios onde os testes são rodados automaticamente.
+
+1. Na própria branch da Task, quando houver um commit, automaticamente os testes referentes a branch atual são iniciados e testados na própria branch. O ambiente em que o teste será executado é o oferecido pelo Github Actions
+2. Na branch de development, quando houver um merge, todos os testes unitários são testados no mesmo ambiente, o Github Actions
+3. Quando houver um Pull Request da Development para a Main, os testes de integração são rodados, usando o ambiente do Github Actions.
           
 Seguindo esse padrão, podemos garantir maior qualidade aos testes que serão desenvolvidos.
 
-** Utilização de Simuladores nos Testes**
 
-Para que os testes façam sua verificação de forma inidividual, é comum utilizar propriedades que simulem outras funcioanlidades. No jest, podemos utilizar o termo "Mock" para simular um dado retirado do banco de dados, ou então uma chamada de outra parte do sistema que possui um teste próprio. Porém essa funcionalidade deve ser utilizada de forma responsável, pois é possível inutilizar certos testes se mal utilizado
-
-Caso alguém seja pego usando essa ferramenta de forma indevida, o progesso da task em questão é anulado, e é necessário começar tudo denovo, pois a qualidade dessa função e do sistema como um todo foi prejudicada. 
-
- **Ambiente de Teste**
-
-Por conta da falta de gerenciamento de tempo por parte da equipe, utilizamos o espaço do CI, proporcionado pelo Github Actions, para executar os testes de forma padrão. Ou seja, independente de um desenvolvedor testar o codigo localmente, quando houver um Pull Request para a development, todos os testes unitários serão iniciados. Assim como, quando houver um Pull Request para a Main, os testes unitários e de Integração serão iniciados.
-
-Em ambos os casos, se houver algum conflito, o Pull Request será interrompido e deverá ser função do desenvolvedor corrijir os problemas apresentados, até que os testes sejam aprovados.
-
-** Script de Testes**
+#### Script de Testes
 
 Para executar os testes, primeiro é necessário clonar o repositório e instalar as dependencias, assim como já foi descrito em outras áreas da documentação
 
@@ -205,7 +201,12 @@ Para inicar todos os testes, é só digitar no terminal:
 npm test
 ```
 
-O esperado, até o momento atual (25/ 11), é que o sistema conte com cerca de 10 testes, tendo uma cobertura de menos de 20% do sistema. Porem os testes que forem feitos garantem que os reuqisitos desenvolvidos até a ultima sprint estejam funcionado quando forem entregues ao cliente.
+
+
+#### Utilização de Simuladores nos Testes
+
+Para que os testes façam sua verificação de forma inidividual, é comum utilizar propriedades que simulem outras funcionalidades. No jest, podemos utilizar o termo "Mock" para simular um dado retirado do banco de dados, ou então uma chamada de outra parte do sistema que possui um teste próprio. Caso algum desenvolvedor simule algo que deveria ser testado, o progesso da task em questão é anulado, e é necessário refazer o teste, pois a qualidade dessa função e do sistema como um todo foi prejudicada. 
+
 
 ### 4.2  Testes de Integração
 

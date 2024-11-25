@@ -117,9 +117,9 @@ Toda _issue/task_ deve ter uma descrição que fique claro o que deve ser desenv
 Foi definido que para **pequenas** correções de código para suportar um PR ou resolver conflitos, não é obrigatório seguir o padrão de _branch_ e _commits_ referenciados, caso a alteração seja grande, é obrigatório seguir os padrões.
 
 
-### 3.1 - Branches:
+### 2.3 - Branches:
 
-#### 3.1.1 Branch Task
+#### 2.3.1 Branch Task
 - **Descrição**: Usada para desenvolvimento ou correção de uma tarefa específica a partir da branch `development`.
 - **Tipos de branches**:
   - **`Feat/`**: Para novas funcionalidades.
@@ -129,24 +129,24 @@ Foi definido que para **pequenas** correções de código para suportar um PR ou
 - **Responsabilidade do desenvolvedor**:
   - Resolver erros de teste detectados na própria branch task.
 
-#### 3.1.2 Branch Development
+#### 2.3.2 Branch Development
 - **Descrição**: Versão instável do projeto usada para integrar as branches task antes de chegar na `main`.
 - **Processo de integração**:
   - Após concluir uma tarefa, criar um pull request da branch task para a `development`.
   - Executar **testes unitários** para garantir que novas funcionalidades ou correções não quebraram funcionalidades isoladas.
 
-#### 3.1.3 Branch Main
+#### 2.3.3 Branch Main
 - **Descrição**: Versão estável do projeto, usada para deploy em produção.
 - **Processo de integração**:
   - Realizar **testes de integração** na branch `development` antes do merge para a `main`.
   - Garantir que o sistema esteja estável antes do merge
 
 
-### 3.2- Padrões de branches:
+### 2.4- Padrões de branches:
 Para as <i>Tasks Branches</i> foi definido um padrão de nome, todas as <i>branches</i> de <i>task</i> são nomeadas com <i>Fix</i> ou <i>Feat</i> no começo, sendo <i>Fix</i> para correção de erros e <i>Feat</i> para desenvolvimento de novas <i>features</i>. Após a definição de <i>Fix</i> ou <i>Feat</i> colocamos o nome da <i>task</i> ou um nome que se refere ao nome da task.<br/> 
 Aplicando o padrão uma <i>Task branch</i> ficaria da seguinte forma: <b>Feat/sistema-de-login</b>.
 
-### 3.3 - Padrões de commits:
+### 2.5 - Padrões de commits:
 Os padrões de <i>commits</i> a seguir são aplicados no desenvolvimento ou correção de uma de uma parte do sistema, sempre fazendo referência à uma task do projeto. <br/>
 <p>No exemplo de uma <i>task</i> de desenvolver sistema de login, para todo commit na <i>task branch</i> referente à <i>task</i> de sistema de <i>login</i>, é necessário referenciar o número da <i>task</i>, por exemplo: caso o número da <i>task</i> de desenvolver sistema de <i>login</i> seja #18, todos os commits na <i>task branch</i> vão referenciar a <i>task</i>, desta forma o commit ficaria como no seguinte exemplo: <b>Add funcao de token(ref #18)</b>.
 
@@ -156,20 +156,20 @@ Vale ressaltar o seguinte padrão para títulos de <i>commit</i>:
 <li><b>Fix: </b>Para correção de algo no código;</li>
 <li><b>Update: </b> Para atualização de código</li> 
 
-### 3.4 - Padrão do <i>pull request</i>:
+### 2.6 - Padrão do <i>pull request</i>:
 Os padrões definidos para os _pull requests_ são simples, basta comentar _close_ ou _fix_ e o número da _task_ ou colocar o número da _task_ no nome do _pull request_, sendo assim a descrição de um PR ficaria de acordo com o seguinte exemplo: closes #18 ou nome do pull request # 18.
 
 
-## 4 - Testes
+## 3 - Testes
 
-### 4.1 - Testes Unitários:
+### 3.1 - Testes Unitários:
 
 Para um sistema como o nosso, é preciso garantir ao cliente que todas as funcionalidades operam como esperado e estão prontas para serem usadas pelo usuário final. Portanto é necessário que cada funcionalidade tenha no mínimo um teste, e posteriormente haja testes que envolvam mais que uma funcionalidade, também chamados de testes unitários e testes de integração. 
 
 Cada desenvolvedor tem a responsabilidade de escrever os testes para a funcionalidade na própria branch da task que está trabalhando, para verificar que seu código está funcionando corretamente.
 
 
-#### Padrão e Ferramentas
+** Padrão e Ferramentas**
 
 Por conta do nosso sistema utilizar Typescript em toda a sua estrutura, optamos por utilizar a ferramenta Jest para que pudéssemos testar nosso produto.
 
@@ -225,7 +225,7 @@ npm test
 Para que os testes façam sua verificação de forma inidividual, é comum utilizar propriedades que simulem outras funcionalidades. No jest, podemos utilizar o termo "Mock" para simular um dado retirado do banco de dados, ou então uma chamada de outra parte do sistema que possui um teste próprio. Caso algum desenvolvedor simule algo que deveria ser testado, o progesso da task em questão é anulado, e é necessário refazer o teste, pois a qualidade dessa função e do sistema como um todo foi prejudicada. 
 
 
-### 4.2  Testes de Integração
+### 3.2  Testes de Integração
 
 Os testes de integração são tão importantes quanto os unitários, já que garantem a qualidade e segurança da comunicação entre uma funcionalidade e outra dentro do sistema.
 
@@ -247,27 +247,27 @@ Os testes de integração são feitos, até certo ponto, de forma semelhante aos
 
 * O objetivo final, conforme for possivel, é aumentar ao máximo a cobertura de testes unitários e de integração, garantindo maior qualidade ao sistema.
 
-## 5 - Release
+## 4 - Release
 
 A versão estável do projeto é mantida na branch main. Após a execução e validação de todos os testes, que garantem que as funcionalidades desenvolvidas estão operando conforme o esperado e sem regressões, realizamos o merge da branch de desenvolvimento para a main, incorporando as últimas atualizações e melhorias ao código estável. Esse processo assegura que a main contenha sempre uma versão funcional e pronta para produção, minimizando riscos e mantendo a qualidade do sistema.
 
-## 6 - Deploy Automático
+## 5 - Deploy Automático
 
 O deploy (ou implantação) é a etapa do processo de DevOps em que o software é disponibilizado para uso em ambientes de produção. Essa fase é crucial, pois envolve a transferência das mudanças feitas no código para um ambiente acessível aos usuários finais.
 
-## 7 - Workflow
+## 6 - Workflow
 
 Workflow é uma sequência de tarefas ou etapas automatizadas que são executadas automaticamente em resposta a um evento no repositório. O propósito do workflow é automatizar processos como testes, build e deploy.
 
-## 7.1 Porque e para o que usá-los:
+## 6.1 Porque e para o que usá-los:
 
-***7.1.1 Porque:***
+***6.1.1 Porque:***
 * Automação: Automatiza tarefas repetitivas como testes, builds e deploys, economizando tempo e esforço manual.
 * Consistência: Garante que processos sejam realizados de forma consistente, sempre com os mesmos parâmetros e condições.
 * Integração contínua: Facilita a integração contínua (CI) e a entrega contínua (CD), permitindo testes automáticos e deploys após cada alteração no código.
 * Eficiência: Reduz o risco de erro humano, como esquecimentos ou inconsistências na execução de tarefas.
 
-***7.1.2 Para o que:***
+***6.1.2 Para o que:***
 * Testes automáticos: Executar testes de unidade, integração ou outros sempre que houver alterações no código.
 * Build/Compilação: Automatizar o processo de build de software, incluindo compilação e geração de artefatos.
 * Deploy: Realizar o deploy automático de aplicações para ambientes de produção ou staging após a aprovação.

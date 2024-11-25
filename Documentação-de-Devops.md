@@ -119,7 +119,7 @@ Foi definido que para **pequenas** correções de código para suportar um PR ou
 
 ### 3.1 - Branches:
 
-###3.1.1 Branch Task
+#### 3.1.1 Branch Task
 - **Descrição**: Usada para desenvolvimento ou correção de uma tarefa específica a partir da branch `development`.
 - **Tipos de branches**:
   - **`Feat/`**: Para novas funcionalidades.
@@ -129,13 +129,13 @@ Foi definido que para **pequenas** correções de código para suportar um PR ou
 - **Responsabilidade do desenvolvedor**:
   - Resolver erros de teste detectados na própria branch task.
 
-### 3.1.2 Branch Development
+#### 3.1.2 Branch Development
 - **Descrição**: Versão instável do projeto usada para integrar as branches task antes de chegar na `main`.
 - **Processo de integração**:
   - Após concluir uma tarefa, criar um pull request da branch task para a `development`.
   - Executar **testes unitários** para garantir que novas funcionalidades ou correções não quebraram funcionalidades isoladas.
 
-### 3.1.3 Branch Main
+#### 3.1.3 Branch Main
 - **Descrição**: Versão estável do projeto, usada para deploy em produção.
 - **Processo de integração**:
   - Realizar **testes de integração** na branch `development` antes do merge para a `main`.

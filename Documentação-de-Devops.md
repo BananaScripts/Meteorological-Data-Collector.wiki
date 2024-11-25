@@ -259,6 +259,29 @@ Workflow é uma sequência de tarefas ou etapas automatizadas que são executada
 
 ## 7.2 Workflow da equipe
 
+***7.2.1 Branch Task***
+- **Descrição**: Usada para desenvolvimento ou correção de uma tarefa específica a partir da branch `development`.
+- **Tipos de branches**:
+  - **`Feat/`**: Para novas funcionalidades.
+    - Padrão: `Feat/(nome_da_task_que_está_no_issues)`
+  - **`Fix/`**: Para correções de bugs.
+    - Padrão: `Fix/(nome_da_task_que_será_corrigida)`
+- **Responsabilidade do desenvolvedor**:
+  - Resolver erros de teste detectados na própria branch task.
+
+***7.2.2 Branch Development***
+- **Descrição**: Versão instável do projeto usada para integrar as branches task antes de chegar na `main`.
+- **Processo de integração**:
+  - Após concluir uma tarefa, criar um pull request da branch task para a `development`.
+  - Executar **testes unitários** para garantir que novas funcionalidades ou correções não quebraram funcionalidades isoladas.
+
+***7.2.3 Branch Main***
+- **Descrição**: Versão estável do projeto, usada para deploy em produção.
+- **Processo de integração**:
+  - Realizar **testes de integração** na branch `development` antes do merge para a `main`.
+  - Garantir que o sistema esteja estável antes do merge
+
+
 
 
 <br/>

@@ -70,7 +70,7 @@ Graças a testes como esse, podemos ter uma experiencia mais próxima do usuári
 
 Os testes de integração são feitos, até certo ponto, de forma semelhante aos testes unitários, porem há algumas diferenças principais.
 
-### Como criar seu teste (Antes de desenvolver a funcionalidade)
+### Como criar seu teste
 
 1. Vá até a raiz do projeto e procure a pasta "__tests__".
 2. Entre na pasta "__tests__", entre na pasta "integration" e crie uma nova pasta com o nome do que será testado.

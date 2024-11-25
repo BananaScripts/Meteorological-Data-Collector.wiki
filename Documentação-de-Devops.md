@@ -119,11 +119,28 @@ Foi definido que para **pequenas** correções de código para suportar um PR ou
 
 ### 3.1 - Branches:
 
-Branch | Descrição |
--------------------------|---------------------------|
-Main| _Branch_ com uma versão estável do produto. | 
-Development | _Branch_ com uma versão instável do produto, é a _branch_ base para desenvolver novas _features_. | 
-Task Branch | _Branch_ para desenvolvimento de _tasks_, originária da _branch_ _development_. |
+###3.1.1 Branch Task
+- **Descrição**: Usada para desenvolvimento ou correção de uma tarefa específica a partir da branch `development`.
+- **Tipos de branches**:
+  - **`Feat/`**: Para novas funcionalidades.
+    - Padrão: `Feat/(nome_da_task_que_está_no_issues)`
+  - **`Fix/`**: Para correções de bugs.
+    - Padrão: `Fix/(nome_da_task_que_será_corrigida)`
+- **Responsabilidade do desenvolvedor**:
+  - Resolver erros de teste detectados na própria branch task.
+
+### 3.1.2 Branch Development
+- **Descrição**: Versão instável do projeto usada para integrar as branches task antes de chegar na `main`.
+- **Processo de integração**:
+  - Após concluir uma tarefa, criar um pull request da branch task para a `development`.
+  - Executar **testes unitários** para garantir que novas funcionalidades ou correções não quebraram funcionalidades isoladas.
+
+### 3.1.3 Branch Main
+- **Descrição**: Versão estável do projeto, usada para deploy em produção.
+- **Processo de integração**:
+  - Realizar **testes de integração** na branch `development` antes do merge para a `main`.
+  - Garantir que o sistema esteja estável antes do merge
+
 
 ### 3.2- Padrões de branches:
 Para as <i>Tasks Branches</i> foi definido um padrão de nome, todas as <i>branches</i> de <i>task</i> são nomeadas com <i>Fix</i> ou <i>Feat</i> no começo, sendo <i>Fix</i> para correção de erros e <i>Feat</i> para desenvolvimento de novas <i>features</i>. Após a definição de <i>Fix</i> ou <i>Feat</i> colocamos o nome da <i>task</i> ou um nome que se refere ao nome da task.<br/> 
@@ -256,31 +273,6 @@ Workflow é uma sequência de tarefas ou etapas automatizadas que são executada
 * Deploy: Realizar o deploy automático de aplicações para ambientes de produção ou staging após a aprovação.
 * Análise de código: Integrar ferramentas de análise estática de código para verificar problemas de qualidade ou segurança.
 * Notificações: Enviar alertas ou relatórios de status (sucesso ou falha) de builds ou testes.
-
-## 7.2 Workflow da equipe
-
-***7.2.1 Branch Task***
-- **Descrição**: Usada para desenvolvimento ou correção de uma tarefa específica a partir da branch `development`.
-- **Tipos de branches**:
-  - **`Feat/`**: Para novas funcionalidades.
-    - Padrão: `Feat/(nome_da_task_que_está_no_issues)`
-  - **`Fix/`**: Para correções de bugs.
-    - Padrão: `Fix/(nome_da_task_que_será_corrigida)`
-- **Responsabilidade do desenvolvedor**:
-  - Resolver erros de teste detectados na própria branch task.
-
-***7.2.2 Branch Development***
-- **Descrição**: Versão instável do projeto usada para integrar as branches task antes de chegar na `main`.
-- **Processo de integração**:
-  - Após concluir uma tarefa, criar um pull request da branch task para a `development`.
-  - Executar **testes unitários** para garantir que novas funcionalidades ou correções não quebraram funcionalidades isoladas.
-
-***7.2.3 Branch Main***
-- **Descrição**: Versão estável do projeto, usada para deploy em produção.
-- **Processo de integração**:
-  - Realizar **testes de integração** na branch `development` antes do merge para a `main`.
-  - Garantir que o sistema esteja estável antes do merge
-
 
 
 

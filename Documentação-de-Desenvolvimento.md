@@ -90,7 +90,10 @@ closes #18 ou o título do pull request poderia ser #18
 
 A realização de testes de código é uma etapa fundamental para garantir a qualidade do projeto. Estabelecemos diretrizes específicas que devem ser seguidas durante a criação e execução dos testes. Cada desenvolvedor tem a responsabilidade de escrever os testes para a funcionalidade na própria branch da task que está trabalhando, para verificar que seu código está funcionando corretamente.
 
-Para desenvolver os testes unitários para branch task crie ela dentro de /_tests/unit/Nome_de_sua_branch_task/:
+Para desenvolver os testes unitários para branch task crie ela dentro de /_tests/unit/tasks/Nome_de_sua_branch_task/:
+
+### 5.2 - Testes de integração:
+Os testes de integração são realizados pela equipe de testes, responsáveis por validar a interação entre os diferentes módulos e componentes do sistema, como a integração com o banco de dados, APIs e outros serviços. O objetivo é garantir que as diferentes partes do sistema funcionem corretamente quando combinadas, simulando cenários reais de uso.
 
 ```
 projeto-raiz/
@@ -107,10 +110,6 @@ projeto-raiz/
             
 ```
 
-
-### 5.2 - Testes de integração:
-
-É um arquivo que verifica se ocorreu algum erro após a integração, ele se localiza na pasta Git do projeto e é feito automaticamente
 
 ## 6- Conclusão de uma task
 

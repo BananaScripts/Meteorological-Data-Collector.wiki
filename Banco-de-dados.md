@@ -67,7 +67,7 @@ Arquivos da pasta 'DataConfig'
 ## 2 - Dicionário de dados
 
 
-### Tabela de Usuários
+**Tabela de Usuários**
 
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
@@ -78,7 +78,7 @@ E-mail | email | Varchar/ String  | E-mail para contato com o usuário | String(
 Senha | senha | Varchar/ String  | Senha para fazer o login | String(*) | Não |
 
 
-### Tabela de Estações
+**Tabela de Estações**
 
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
@@ -90,7 +90,7 @@ Número do local | numero | Number/ Int | Número do local, ou seja, o endereço
 CEP | cep | Varchar/ String | CEP de onde a estação está, ou seja, o endereço | String(*) | Não |
 
 
-### Tabela de Tipo de Parametro
+** Tabela de Tipo de Parametro**
 
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
@@ -109,7 +109,7 @@ Código da estação | cod_estacao | Number/ Int | ID referente a estação que 
 Código do tipo de parametro | cod_tipoParametro | Number/ Int | ID do parametro que pertence a essa estação | Int(4) | Não |
 
 
-### Tabela de Dados
+** Tabela de Dados**
 
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
@@ -127,7 +127,7 @@ Valor alvo do alarme | valor | Varchar/ String | Valor que precisa ser atingido 
 Condição do alarme | condicao | Varchar/ String | Condição que o alarme possui | "Igual a", "Menor que", "Maior que", "Maior ou Igual a", "Menor ou Igual a" | Não |
 Código do parametro | cod_parametro | Number/ Int | ID do parametro que está relacionado ao alarme | Int(4) | Não |
 
-### Tabela de Histórico dos Alarmes
+**Tabela de Histórico dos Alarmes**
 
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|

@@ -101,7 +101,7 @@ Unidade de medida | unidadeMedida | Varchar/ String | Unidade de Medida que é c
 Json | json | Varchar/ String | Valor que é recebido pela estação, usado para fazer o tratamento dos dados | String(*) | Não |
 
 
-### Tabela de Parametros
+**Tabela de Parametros**
 
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
@@ -118,7 +118,7 @@ Valor do dado | valor | Number/ Int | Dado recebido da estação meteorológica 
 Unixtime do dado | unixtime | Number/ Int | Unidade de tempo de quando o dado foi coletado pela estação meteorológica | Int(*) | Não |
 
 
-### Tabela de Alarmes
+** Tabela de Alarmes**
 
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|

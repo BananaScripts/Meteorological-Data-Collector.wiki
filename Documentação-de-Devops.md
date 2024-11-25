@@ -14,7 +14,7 @@ Deploy | Docker, Google Cloud |
 ### - Requisitos:
 ***
 
-#### Funcionais:
+#### 1.1 - Funcionais:
 Issues relacionadas com requisitos funcionais: [link](https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+Funcional%22)
 
 **1.1.1 - Requisito 1: Captação de dados das estações ao longo do tempo**
@@ -73,7 +73,7 @@ Issues relacionadas com requisitos funcionais: [link](https://github.com/BananaS
 
 ***
 
-#### Não funcionais:
+#### 1.2 - Não funcionais:
 Issues relacionadas com requisitos não funcionais: [link](https://github.com/BananaScripts/Meteorological-Data-Collector/issues?q=is%3Aissue+is%3Aclosed+label%3A%22Requisito+N%C3%A3o+Funcional%22)
 
 **1.2.1 - Requisito 10: Implementar CI/CD**

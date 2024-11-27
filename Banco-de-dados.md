@@ -186,6 +186,10 @@ Ao seguir esses passos, considerando que cada desenolvedor tem uma instancia pr�
 
 Como o padrão de branchs é semelhante ao do banckend, basta usar a versão/ branch com o mesmo nome e, caso necessário, verificar a data dos ultimos commits para ter mais exatidão.
 
+** Quando se conectar a uma das intancias principais (desenvolvimento/ produção) **
+
+Quando os outros submodulos estiverem com a development/ main atualizadas e precisarem das alterações feitas no banco de dados, o desenvolvedor pode e deve alterar a instancia principal, aplicando as novas migrations ao banco de dados.
+
 ***
 <br>
 

@@ -177,7 +177,7 @@ O versionamento do banco de dados é baseado nas Tasks da Sprint. Cada desenvolv
 2. Alterar o Schema e os dados dos arquivos 'dataConfig_Development' e 'dataConfig_Tests', conforme as alterações feitas
 3. Criar o arquivo .env na raiz do submodulo com a conexão da instancia individual
 4. Instalar as dependencias com o comando 'npm i'
-5. Executar o comando o comando 'npm run DB:Deploy' e em seguida,  'npm run DB:Restart' (Pare o comando quando não houver mais resposta no terminal)
+5. Executar o comando 'npm run DB', depois o comando 'npm run DB:Deploy'  e em seguida,  'npm run DB:Restart' (Pare o comando quando não houver mais resposta no terminal)
 6. Criar um Pull Request para a branch development, quando a tarefa for concluida
 
 Ao seguir esses passos, considerando que cada desenolvedor tem uma instancia própria do banco de dados, com cada um uma branch e cada um dados diferentes, é garantido o versionamento completo do Banco de Dados.

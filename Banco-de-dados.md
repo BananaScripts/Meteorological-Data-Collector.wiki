@@ -182,6 +182,9 @@ O versionamento do banco de dados é baseado nas Tasks da Sprint. Cada desenvolv
 
 Ao seguir esses passos, considerando que cada desenolvedor tem uma instancia própria do banco de dados, com cada um uma branch e cada um dados diferentes, é garantido o versionamento completo do Banco de Dados.
 
+** Como saber qual versão do Banco de dados se conecta a qual versão do Backend? **
+
+Como o padrão de branchs é semelhante ao do banckend, basta usar a versão/ branch com o mesmo nome e, caso necessário, verificar a data dos ultimos commits para ter mais exatidão.
 
 ***
 <br>
@@ -225,6 +228,8 @@ Sempre que um desenvolvedor estiver na sua própria branch do Banco de dados, el
 **Exemplo: 07.11_Versionamento.do.Banco_Douglas_03**
 
 Assim que houver uma nova alteração no schema do Prisma, é prciso rodar o comando 'npm run DB:Deploy', alem do commit, para que a alteração seja aplicada na instancia própria do Banco.
+
+* Importante reforçar que, se houver mais de uma migration no mesmo dia, elas podem possuir nomes semelhantes, e devem ser utilizadas em conjunto
 
 ***
 <br>

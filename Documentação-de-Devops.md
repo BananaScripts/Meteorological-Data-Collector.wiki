@@ -162,90 +162,73 @@ Os padrões definidos para os _pull requests_ são simples, basta comentar _clos
 
 ## 3 - Testes
 
-### 3.1 - Testes Unitários:
+O projeto implementa uma abordagem robusta para garantir a qualidade do código por meio de testes unitários e testes de integração, desenvolvidos com Jest em TypeScript. A estrutura dos testes segue uma organização modular e escalável, permitindo fácil manutenção e extensibilidade.
 
-Para um sistema como o nosso, é preciso garantir ao cliente que todas as funcionalidades operam como esperado e estão prontas para serem usadas pelo usuário final. Portanto é necessário que cada funcionalidade tenha no mínimo um teste, e posteriormente haja testes que envolvam mais que uma funcionalidade, também chamados de testes unitários e testes de integração. 
+### 3.1 - Testes unitários
 
-Cada desenvolvedor tem a responsabilidade de escrever os testes para a funcionalidade na própria branch da task que está trabalhando, para verificar que seu código está funcionando corretamente.
+Os testes unitários verificam o comportamento de funções e métodos de forma isolada, garantindo que cada componente do sistema funcione conforme esperado. Eles estão organizados na pasta `src/__tests__/unit`, com cada funcionalidade possuindo sua própria subpasta. Essa estrutura facilita a identificação e execução de testes específicos.
 
+Nesses testes deve ser utilizado mocks para testar o funcionamento específico dessa funcionalidade. Um exemplo prático é o teste da função de migração de dados entre MongoDB e Prisma, onde seria necessário criar mocks personalizados para os métodos do Prisma, garantindo a simulação do comportamento real em um ambiente controlado.
 
-** Padrão e Ferramentas**
+### 3.1.1 - Quem é responsável pelos testes unitários e quando devem ser feitos?
 
-Por conta do nosso sistema utilizar Typescript em toda a sua estrutura, optamos por utilizar a ferramenta Jest para que pudéssemos testar nosso produto.
+Os testes unitários devem ser criados durante o desenvolvimento de uma task pelo próprio desenvolvedor dessa task, utilizando mocks para garantir que não hajam erros e tendo o foco de testar o funcionamento isolado da funcionalidade sendo criada
 
-Como padrão, definimos que o desenvolvedor é responsavel por criar o teste depois de ter feito o código, para garantir a qualidade do sistema.
+### 3.1.2 - Execução dos testes
 
+- **1.** Manualmente, o desenvolvedor deve executar o teste e verificar o funcionamento sempre que desejar utilizando
+- **2.** Automaticamente a cada commit na branch de task
 
-Para desenvolver os testes unitários para branch task crie ela dentro de /_tests/unit/Nome_de_sua_branch_task/:
+Para rodar os testes de utiliza o comando `npm test`
 
-```
-projeto-raiz/
-└── __tests__/
-    ├── unit/
-    |   └── tasks
-    │       └── Fix-Sistema-de-Alerta/       # Nome da Branch
-    │           └── sistemaDeAlertaTest.ts   # Teste desta Branch
-    │  
-    │       
-    └── integration/
-        └── loginTest.ts                  # Exemplo de teste de integração
-            
-            
-```
+### 3.2 - Testes de integração
 
+Os testes de integração para o projeto são responsáveis por validar a interação entre diferentes componentes e garantir que o fluxo de dados funcione conforme o esperado nos cenários mais próximos ao ambiente de produção.
 
-#### Ambiente de Teste
+### 3.2.1 - Quando devem ser feitos?
 
-Os testes passam pro 3 estágios onde os testes são rodados automaticamente.
+Os testes devem ser feitos após do desenvolvimento de uma funcionalidade. O desenvolvedor do teste deverá criar um script que irá verificar o funcionamento da funcionalidade, baseando na interação de todos os componentes internos dela. Por exemplo, no desenvolvimento dos usuários dentro do sistema, o teste de integração deverá seguir o fluxo de criar um usuário novo, visualizar ele, atualizar, visualizar novamente e deleta-lo, assim garantindo que todas as unidades internas dele funcionam enquanto estão interagindo entre si.
 
-1. Na própria branch da Task, quando houver um commit, automaticamente os testes referentes a branch atual são iniciados e testados na própria branch. O ambiente em que o teste será executado é o oferecido pelo Github Actions
-2. Na branch de development, quando houver um merge, todos os testes unitários são testados no mesmo ambiente, o Github Actions
-3. Quando houver um Pull Request da Development para a Main, os testes de integração são rodados, usando o ambiente do Github Actions.
-          
-Seguindo esse padrão, podemos garantir maior qualidade aos testes que serão desenvolvidos.
+Eles estão organizados na pasta `src/__tests__/integration`
 
+### 3.2.2 - Quem deve fazer?
 
-#### Script de Testes
+Um desenvolvedor dedicado ou alguém com mais experiência na area de testes será encarregado para essa tarefa, seguindo como base os critérios de aceitação das features definidos para a tarefa
 
-Para executar os testes, primeiro é necessário clonar o repositório e instalar as dependencias, assim como já foi descrito em outras áreas da documentação
+### 3.3 - Fluxo dos testes
 
-```
-npm install
-```
+#### 1. Desenvolvimento Inicial da Task  
+O desenvolvedor inicia a implementação da task seguindo o fluxo padrão de desenvolvimento.  
+- A task é desenvolvida com base nos critérios de aceitação definidos previamente.  
+- O código deve ser estruturado e funcional para atender aos requisitos estabelecidos.
 
-Para inicar todos os testes, é só digitar no terminal:
-```
-npm test
-```
+#### 2. Criação de Teste Unitário  
+Após a conclusão da implementação inicial, o desenvolvedor cria testes unitários para validar o comportamento das funcionalidades de forma isolada.  
+- **Objetivo**: Garantir que cada método ou função funcione conforme o esperado.  
+- **Estratégia**: Utilizar mocks, quando necessário, para simular dependências externas.  
+- Os testes devem ser adicionados à branch da feature criada pelo desenvolvedor.  
+- A execução dos testes ocorre automaticamente em cada commit ou pull request nesta branch.
 
+#### 3. Desenvolvimento de Teste de Integração  
+Quando a task e os testes unitários estiverem prontos, o desenvolvedor responsável pelos testes de integração cria casos para validar o funcionamento da task no contexto do sistema completo.  
+- **Objetivo**: Verificar a interação entre componentes e simular cenários reais (ex.: conexões com APIs ou bancos de dados).  
+- O código dos testes de integração é incluído na branch **develop**, centralizando a gestão de integração.
 
+#### 4. Execução de Testes de Integração no Merge  
+Ao enviar a branch **development** para a **main**, os testes de integração são automaticamente executados no pipeline de CI/CD.  
+- **Objetivo**: Garantir que a task integrada ao sistema não introduza regressões ou quebras.  
+- Caso algum teste falhe, o merge é bloqueado até que os problemas sejam corrigidos.
 
-#### Utilização de Simuladores nos Testes
+#### 5. Finalização da Task  
+Após o sucesso no pipeline, a task é considerada pronta para ser implementada na produção.  
+- Toda a documentação do código, testes e critérios de aceitação é atualizada.  
+- A entrega é registrada para manter o rastreamento das mudanças realizadas.
 
-Para que os testes façam sua verificação de forma inidividual, é comum utilizar propriedades que simulem outras funcionalidades. No jest, podemos utilizar o termo "Mock" para simular um dado retirado do banco de dados, ou então uma chamada de outra parte do sistema que possui um teste próprio. Caso algum desenvolvedor simule algo que deveria ser testado, o progesso da task em questão é anulado, e é necessário refazer o teste, pois a qualidade dessa função e do sistema como um todo foi prejudicada. 
+### 3.4 - O que fazer em caso de erros
 
-
-### 3.2  Testes de Integração
-
-Os testes de integração são tão importantes quanto os unitários, já que garantem a qualidade e segurança da comunicação entre uma funcionalidade e outra dentro do sistema.
-
-Graças a testes como esse, podemos ter uma experiencia mais próxima do usuário e evitar certos erros que passariam sem os testes de integração.
-
- **Padrões de testes**
-
-Os testes de integração são feitos, até certo ponto, de forma semelhante aos testes unitários, porem há algumas diferenças principais.
-
-** Como criar seu teste**
-
-1. Vá até a raiz do projeto e procure a pasta "__tests__".
-2. Entre na pasta "__tests__", entre na pasta "integration" e crie uma nova pasta com o nome do que será testado.
-3. Com a pasta criada, crie no mínimo um arquivo referente a funcionalidade a ser testada com .test.tsx no final. Exemplo abaixo.
-4. Com o que será testado em mãos, crie um teste que avalia não somente a comunicação de dois serviços ou funcionalidades, mas que tambem veirfique a qualidade de segurança da comunicação.
-5. Com os testes feitos e tendo tido um resultado positivo localmente, suba os códigos para a branch Feat/ Testes-Integração e faça um Pull Request para a development.
-6. Verifique se o resultado do CI será como esperado, e se for faça o merge na branch de development e avise a equipe via Whatsapp do novo teste de integração
-
-
-* O objetivo final, conforme for possivel, é aumentar ao máximo a cobertura de testes unitários e de integração, garantindo maior qualidade ao sistema.
+- **Caso um erro ocorra durante o desenvolvimento da dask**, antes do merge para a development for feito, o desenvolvedor deve já corrigir os erros, garantindo que a feature só seja colocada na development quando os testes unitários estiverem corretos
+- **Caso um erro em um teste ocorra por uma alteração especifica**, o desenvolvedor que fez essa alteração deverá verificar o que aconteceu que levou ao erro e realizar as devidas alterações.
+- **Caso um erro ocorra por uma alteração anterior**, o desenvolvedor deverá verificar o fluxo do github para identificar o commit responsável pelo erro e comunicar tanto para a equipe quanto para o desenvolvedor responsável pela alteração
 
 ## 4 - Release
 

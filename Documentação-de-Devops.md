@@ -238,27 +238,26 @@ A versão estável do projeto é mantida na branch main. Após a execução e va
 
 O deploy (ou implantação) é a etapa do processo de DevOps em que o software é disponibilizado para uso em ambientes de produção. Essa fase é crucial, pois envolve a transferência das mudanças feitas no código para um ambiente acessível aos usuários finais.
 
-## 6 - Workflow
+## 6 - Workflow 
 
-Workflow é uma sequência de tarefas ou etapas automatizadas que são executadas automaticamente em resposta a um evento no repositório. O propósito do workflow é automatizar processos como testes, build e deploy.
+O workflow é uma sequência de tarefas ou etapas automatizadas executadas em resposta a eventos específicos em um repositório de código, com o objetivo de automatizar processos como testes, build e deploy.
 
 ***6.1 Porque e para o que usá-los:***
 
 ***6.1.1 Porque:***
-* Automação: Automatiza tarefas repetitivas como testes, builds e deploys, economizando tempo e esforço manual.
-* Consistência: Garante que processos sejam realizados de forma consistente, sempre com os mesmos parâmetros e condições.
-* Integração contínua: Facilita a integração contínua (CI) e a entrega contínua (CD), permitindo testes automáticos e deploys após cada alteração no código.
-* Eficiência: Reduz o risco de erro humano, como esquecimentos ou inconsistências na execução de tarefas.
+* Automação: O workflow permite automatizar tarefas repetitivas, como a execução de testes, a compilação (build) e a implementação (deploy), economizando tempo e evitando a necessidade de ações manuais.
+* Consistência: Garante que processos sejam realizados de forma consistente, com os mesmos parâmetros e condições para cada execução.
+* Integração Contínua (CI) e Entrega Contínua (CD): Facilita a prática de CI/CD, permitindo testes e deploys automáticos a cada alteração no código, aumentando a qualidade e velocidade do desenvolvimento.
+* Eficiência: Reduz o risco de erros humanos, como falhas no processo devido a esquecimentos ou inconsistências na execução de tarefas repetitivas.
 
 ***6.1.2 Para o que:***
 * Testes automáticos: Executar testes de unidade, integração ou outros sempre que houver alterações no código.
 * Build/Compilação: Automatizar o processo de build de software, incluindo compilação e geração de artefatos.
 * Deploy: Realizar o deploy automático de aplicações para ambientes de produção ou staging após a aprovação.
-* Análise de código: Integrar ferramentas de análise estática de código para verificar problemas de qualidade ou segurança.
-* Notificações: Enviar alertas ou relatórios de status (sucesso ou falha) de builds ou testes.
 
 ***6.2 Worflow utilizado***
 
+Frontend:
 ```yml
 name: CI development
 
@@ -395,24 +394,49 @@ jobs:
           --timeout 600
 ```
 
-***6.3 Pipelines Utilizadas***
-* O workflow acima é projetado para cobrir várias pipelines de integração e entrega contínua. Aqui estão as pipelines específicas que são executadas com base nas diferentes situações dos repositórios:
+Backend: se consiste no mesmo fluxo, porém, com a adição de 3 paços
+```yml
+ #Inciar Banco de Dados
+    - name: Iniciar Submodulo
+      run: |
+        cd db
+        git submodule init
+        git submodule update
+        
+    - name: Mudar para branch Development no submodulo de BD
+      run: |
+        cd db
+        git checkout Development
 
-_1. Pipeline de Build e Testes para Branch de Tarefa_
-* Objetivo: Quando você trabalha em uma branch de tarefa (ex: Fix/*, Feat/*), essa pipeline faz o build do projeto e executa os testes específicos da tarefa.
+#Inciado Servidor
+    - name: Iniciar Servidor
+      run: |
+          npm run dev & 
+          echo $! > server_pid.txt
+```
+
+
+***6.3 Pipelines Utilizadas***
+* As pipelines do workflow são configuradas para diferentes estágios do processo de desenvolvimento e implantação. As pipelines específicas para cada situação são as seguintes:
+
+_1. Pipeline de Build e Testes para Branch de Task_
+* Objetivo: Quando você trabalha em uma branch de task (ex: Fix/*, Feat/*), essa pipeline faz o build do projeto e executa os testes específicos da tarefa.
 * Ações:
 * * Instalar dependências.
+* * Inicia o banco de dados e o servidor (caso esteja no backend)
 * * Rodar os testes específicos da feature.
 
 _2. Pipeline de Build e Testes para a Branch development_
 * Objetivo: Após um merge de uma branch de task para a development, essa pipeline executa todos os testes unitários da branch development para garantir que as mudanças recém adicionadas não quebrem nada no código.
 * Ações:
 * * Instalar dependências.
+* * Inicia o banco de dados e o servidor (caso esteja no backend)
 * * Rodar todos os testes unitários da branch development.
 
 _3. Pipeline de Testes de Integração no Pull Request de development para main_
 * Objetivo: Quando um pull request é feito para integrar development com main, essa pipeline roda os testes de integração para garantir que a alicação esteja funcionando como um todo.
 * Ações:
+* * Inicia o banco de dados e o servidor (caso esteja no backend)
 * * Rodar os testes de integração.
 
 _4. Pipeline de Deploy na Branch main_
@@ -430,7 +454,7 @@ _4. Pipeline de Deploy na Branch main_
 1. Após o merge da development para main: Pipeline 4 é executada e configurada para fazer o deploy do código para o ambiente de produção.
 
 ***6.5 Conclusão***
-Este workflow automatiza todas as etapas de desenvolvimento, desde o build e testes nas branches de tarefa até o deploy da aplicação na branch main. Garantindo que cada mudança no código seja validada de forma consistente antes de ser integrada ao código principal e disponibilizada em produção.
+Este workflow automatiza todas as etapas de desenvolvimento, desde o build e testes nas branches de tarefa até o deploy da aplicação na branch main. Cada mudança no código é validada de forma consistente, assegurando que o código principal esteja sempre em funcionamento e pronto para ser disponibilizado em produção. A integração contínua e a entrega contínua (CI/CD) são fundamentais para garantir a qualidade do software e a rapidez na entrega de novos recursos e correções.
 
 
 

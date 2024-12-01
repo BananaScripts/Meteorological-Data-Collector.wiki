@@ -242,7 +242,7 @@ O deploy (ou implantação) é a etapa do processo de DevOps em que o software �
 
 Workflow é uma sequência de tarefas ou etapas automatizadas que são executadas automaticamente em resposta a um evento no repositório. O propósito do workflow é automatizar processos como testes, build e deploy.
 
- **6.1 Porque e para o que usá-los:**
+***6.1 Porque e para o que usá-los:***
 
 ***6.1.1 Porque:***
 * Automação: Automatiza tarefas repetitivas como testes, builds e deploys, economizando tempo e esforço manual.
@@ -250,14 +250,188 @@ Workflow é uma sequência de tarefas ou etapas automatizadas que são executada
 * Integração contínua: Facilita a integração contínua (CI) e a entrega contínua (CD), permitindo testes automáticos e deploys após cada alteração no código.
 * Eficiência: Reduz o risco de erro humano, como esquecimentos ou inconsistências na execução de tarefas.
 
-** 6.1.2 Para o que:**
+***6.1.2 Para o que:***
 * Testes automáticos: Executar testes de unidade, integração ou outros sempre que houver alterações no código.
 * Build/Compilação: Automatizar o processo de build de software, incluindo compilação e geração de artefatos.
 * Deploy: Realizar o deploy automático de aplicações para ambientes de produção ou staging após a aprovação.
 * Análise de código: Integrar ferramentas de análise estática de código para verificar problemas de qualidade ou segurança.
 * Notificações: Enviar alertas ou relatórios de status (sucesso ou falha) de builds ou testes.
 
+***6.2 Worflow utilizado***
+
+```yml
+name: CI development
+
+on:
+  push:
+    branches:
+      - development
+      - Fix/*
+      - Feat/*
+      - feat/*
+      - fix/*
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-e-teste:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: Configurar Node.js
+      uses: actions/setup-node@v2
+      with:
+        node-version: '20'  
+
+    - name: Instalar Dependências
+      run: |
+        cd seth
+        npm install
+
+    - name: Buildar Projeto
+      run: |
+        cd seth
+        npm run build
+    
+    - name: Rodar Testes
+      run: |
+        # Extração do nome da branch
+        BRANCH_NAME=${GITHUB_REF#refs/heads/}
+
+        echo "Nome da branch: $BRANCH_NAME"
+  
+        # Rodando testes de integração para PRs entre 'development' e 'main'
+        if [[ "$GITHUB_BASE_REF" == "main" && "$GITHUB_HEAD_REF" == "development" ]]; then
+          echo "Rodando testes de integração da branch development para main"
+          cd seth
+          npm test -- seth/src/__tests__/integration
+
+        # Rodando testes para a branch 'development' (mas não deve rodar em PR)
+        elif [[ "$BRANCH_NAME" == "development" ]]; then
+          echo "Rodando testes para branch development"
+          cd seth
+          npm test -- seth/src/__tests__/unit
+
+        # Rodando testes para branches 'Fix/*' ou 'Feat/*'
+        elif [[ "$BRANCH_NAME" == Feat/* ]] || [[ "$BRANCH_NAME" == Fix/* ]] || [[ "$BRANCH_NAME" == feat/* ]] || [[ "$BRANCH_NAME" == fix/* ]]; then
+          FEATURE_TEST_DIR="seth/src/__tests__/unit/tasks/${BRANCH_NAME//\//-}"
+          echo "Verificando se os testes existem em: $FEATURE_TEST_DIR"
+            
+          # Verifica se o diretório de testes da feature existe
+          if [ -d "$FEATURE_TEST_DIR" ]; then
+            echo "Rodando testes para a branch $BRANCH_NAME em $FEATURE_TEST_DIR"
+            cd seth
+            npm test -- $FEATURE_TEST_DIR
+          else
+            echo "Nenhum teste foi encontrado para $BRANCH_NAME. Finalizando."
+          fi
+        fi
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: Autenticar com o Google Cloud
+      uses: google-github-actions/auth@v2
+      with:
+        credentials_json: ${{ secrets.GCP_SA_KEY }}
+
+    - name: Configurar Google Cloud CLI
+      uses: google-github-actions/setup-gcloud@v2
+      with:
+        project_id: ${{ secrets.GCP_PROJECT_ID }}
+
+    - name: Verificar a autenticação
+      run: |
+        gcloud auth list
+        gcloud config list
+
+    - name: Build e Push da Imagem Docker para o Artifact Registry
+      run: |
+        # Definir variáveis do caminho completo da imagem
+        REGION=southamerica-east1
+        PROJECT_ID=${{ secrets.GCP_PROJECT_ID }}
+        REPOSITORY=meteorological-data-collector
+        IMAGE_NAME=meteorological-data-collector
+        FULL_IMAGE_PATH=$REGION-docker.pkg.dev/$PROJECT_ID/$REPOSITORY/$IMAGE_NAME
+
+        # Configurar o Docker para autenticar com o Artifact Registry
+        gcloud auth configure-docker $REGION-docker.pkg.dev --quiet
+
+        # Buildar a imagem Docker
+        docker build -t $FULL_IMAGE_PATH:latest .
+
+        # Push da imagem para o Artifact Registry
+        docker push $FULL_IMAGE_PATH:latest
 
 
-<br/>
+    - name: Verificar a Imagem Docker no Artifact Registry
+      run: |
+        IMAGE_PATH=southamerica-east1-docker.pkg.dev/meteorological-data-collector/meteorological-data-collector/meteorological-data-collector
+
+        echo "Verificando se a imagem Docker foi empurrada corretamente para o Artifact Registry"
+        gcloud artifacts docker images list $IMAGE_PATH --filter="tags:latest" --limit=5
+
+
+    - name: Deploy no Cloud Run
+      run: |
+        REGION=southamerica-east1
+        IMAGE_PATH=southamerica-east1-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/meteorological-data-collector/meteorological-data-collector
+
+        gcloud run deploy metereological-data-collector \
+          --image $IMAGE_PATH:latest \
+          --platform managed \
+          --region $REGION \
+          --allow-unauthenticated \
+          --timeout 600
+```
+
+***6.3 Pipelines Utilizadas***
+* O workflow acima é projetado para cobrir várias pipelines de integração e entrega contínua. Aqui estão as pipelines específicas que são executadas com base nas diferentes situações dos repositórios:
+
+_1. Pipeline de Build e Testes para Branch de Tarefa_
+* Objetivo: Quando você trabalha em uma branch de tarefa (ex: Fix/*, Feat/*), essa pipeline faz o build do projeto e executa os testes específicos da tarefa.
+* Ações:
+* * Instalar dependências.
+* * Rodar os testes específicos da feature.
+
+_2. Pipeline de Build e Testes para a Branch development_
+* Objetivo: Após um merge de uma branch de task para a development, essa pipeline executa todos os testes unitários da branch development para garantir que as mudanças recém adicionadas não quebrem nada no código.
+* Ações:
+* * Instalar dependências.
+* * Rodar todos os testes unitários da branch development.
+
+_3. Pipeline de Testes de Integração no Pull Request de development para main_
+* Objetivo: Quando um pull request é feito para integrar development com main, essa pipeline roda os testes de integração para garantir que a alicação esteja funcionando como um todo.
+* Ações:
+* * Rodar os testes de integração.
+
+_4. Pipeline de Deploy na Branch main_
+* Objetivo: Quando a branch main é atualizada após o merge do pull request feito da development para a main, o código é implantado no ambiente de produção.
+* Ações:
+* * Autenticação no Google Cloud
+* * Build e push da imagem Docker para o Google Artifact Registry.
+* * Deploy da imagem Docker no Google Cloud Run.
+
+***6.4 Fluxo de exucação do Worflow***
+1. Durante o desenvolvimento: Pipelines 1 e 2 são executadas para garantir que o código das branches de tarefa está funcionando corretamente antes de ser mesclado com a development e que a development está livre de erros após o merge.
+
+1. Durante o Pull Request: Pipeline 3 é executada no PR de development para main, rodando os testes de integração.
+
+1. Após o merge da development para main: Pipeline 4 é executada e configurada para fazer o deploy do código para o ambiente de produção.
+
+***6.5 Conclusão***
+Este workflow automatiza todas as etapas de desenvolvimento, desde o build e testes nas branches de tarefa até o deploy da aplicação na branch main. Garantindo que cada mudança no código seja validada de forma consistente antes de ser integrada ao código principal e disponibilizada em produção.
+
+
+
 

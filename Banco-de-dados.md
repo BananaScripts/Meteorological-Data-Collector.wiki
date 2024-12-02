@@ -184,7 +184,7 @@ Ao seguir esses passos, considerando que cada desenolvedor tem uma instancia pr�
 
 ** Como saber qual versão do Banco de dados se conecta a qual versão do Backend? **
 
-Como o padrão de branchs é semelhante ao do banckend, basta usar a versão/ branch com o mesmo nome e, caso necessário, verificar a data dos ultimos commits para ter mais exatidão.
+Como o padrão de branchs é semelhante ao do banckend, basta usar a versão/ branch com o mesmo nome, além de conter também as tags pelas quais é possivel acompanhar o período de desenvolvimento.
 
 ** Quando se conectar a uma das intancias principais (desenvolvimento/ produção) **
 

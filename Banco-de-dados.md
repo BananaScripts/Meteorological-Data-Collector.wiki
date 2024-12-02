@@ -123,7 +123,7 @@ Unixtime do dado | unixtime | Number/ Int | Unidade de tempo de quando o dado fo
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
 Nome do alarme | nome | Varchar/ String | Nome do alarme, definido pelo usuário | String(*) | Não |
-Valor alvo do alarme | valor | Varchar/ String | Valor que precisa ser atingido para acionar o alarme | String(*) | Não |
+Valor alvo do alarme | valor | Number/ Int | Valor que precisa ser atingido para acionar o alarme | Int(*) | Não |
 Condição do alarme | condicao | Varchar/ String | Condição que o alarme possui | "Igual a", "Menor que", "Maior que", "Maior ou Igual a", "Menor ou Igual a" | Não |
 Código do parametro | cod_parametro | Number/ Int | ID do parametro que está relacionado ao alarme | Int(4) | Não |
 
@@ -132,7 +132,7 @@ Código do parametro | cod_parametro | Number/ Int | ID do parametro que está r
 Variável | Nome da Variável | Tipo da Variável | Descrição | Valores Permitidos | Possui valores nulos?
 ----------------------------|------------|-------------|-------------------------------------|-----------|-------------|
 Código do alarme | cod_alarme | Number/ Int | ID referente ao alarme acionado | Int(4) | Não |
-Valor atingido | valor | Varchar/ String | Valor que o parametro atingiu, que levou a acionar o alarme | String(*) | Sim |
+Valor atingido | valor | Number/ Int | Valor que o parametro atingiu, que levou a acionar o alarme | Int(*) | Sim |
 Unixtime do Alarme | unixtime | Number/ Int | Unidade de tempo que registra o momento em que o alarme foi acionado | Int(*) | Não |
 
 

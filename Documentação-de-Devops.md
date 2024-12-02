@@ -195,7 +195,100 @@ Eles estão organizados na pasta `src/__tests__/integration`
 
 Um desenvolvedor dedicado ou alguém com mais experiência na area de testes será encarregado para essa tarefa, seguindo como base os critérios de aceitação das features definidos para a tarefa
 
-### 3.3 - Fluxo dos testes
+### 3.3 - Exemplo de teste de integração
+
+Para ser utilizado de referência e exemplo de funcionamento, segue o teste de integração responsável pelo funcionamento das estações no backend, realizando uma ordem de funções, onde é criado uma estação, ela é visualizada por meio da função, atualizada, visualizada novamente e por fim apagada, para que depois seja verificado se realmente foi deletado. O código tem o objetivo de garantir que, mesmo com mudanças futuras, todos esses passos necessários para o funcionamento das estações permaneça funcional
+
+```typescript
+
+import request from 'supertest';
+import app from '../../Controller/app';
+
+describe('Station Controller Integration Tests', () => {
+  let createdStationId: number;
+  let randomID = generateRandomString(6);
+  const newStation = {
+    macAdress: generateRandomMacAddress(),
+    nome: "Estação " + randomID,
+    cidade: "Cidade Teste",
+    estado: "Estado Teste",
+    numero: 123,
+    cep: "12345-678",
+  };
+
+  const updatedStation = {
+    macAdress: generateRandomMacAddress(),
+    nome: "Estação Atualizada " + randomID,
+    cidade: "Nova Cidade",
+    estado: "Novo Estado",
+    numero: 456,
+    cep: "98765-432",
+  };
+
+  test('Deve listar estações (GET /api/estacoes)', async () => {
+    const response = await request(app).get('/api/estacoes');
+    expect(response.status).toBe(200);
+    expect(Array.isArray(response.body)).toBe(true);
+  });
+
+  test('Deve cadastrar uma estação (POST /api/estacao/cadastrar)', async () => {
+    const response = await request(app).post('/api/estacao/cadastrar').send(newStation);
+    console.log('Resposta - Cadastrar Estação:', response.text);
+    expect(response.status).toBe(201);
+
+    const listResponse = await request(app).get('/api/estacoes');
+    createdStationId = listResponse.body.find(
+      (station: any) => station.macAdress === newStation.macAdress && station.nome === newStation.nome
+    )?.cod_estacao;
+    expect(createdStationId).toBeDefined();
+  });
+
+  test('Deve buscar uma estação (GET /api/estacao/:cod_estacao)', async () => {
+    const response = await request(app).get(`/api/estacao/${createdStationId}`);
+    expect(response.status).toBe(302);
+    expect(response.body).toHaveProperty('nome', newStation.nome);
+  });
+
+  test('Deve atualizar uma estação (PUT /api/estacao/atualizar/:cod_estacao)', async () => {
+    const response = await request(app)
+      .put(`/api/estacao/atualizar/${createdStationId}`)
+      .send(updatedStation);
+
+    expect(response.status).toBe(200);
+    expect(response.text).toBe('Estação atualizada com sucesso.');
+
+    const getResponse = await request(app).get(`/api/estacao/${createdStationId}`);
+    expect(getResponse.body).toHaveProperty('nome', updatedStation.nome);
+  });
+
+  test('Deve deletar uma estação (DELETE /api/estacao/deletar/:cod_estacao)', async () => {
+    const response = await request(app).delete(`/api/estacao/deletar/${createdStationId}`);
+    expect(response.status).toBe(200);
+    expect(response.text).toBe('Estação deletada com sucesso.');
+
+    // Verifica se foi realmente deletada
+    const getResponse = await request(app).get(`/api/estacao/${createdStationId}`);
+    expect(getResponse.status).toBe(404);
+  });
+});
+
+function generateRandomString(length: number): string {
+  //Aqui vai o código de utilidade para geração de strings pseudo-aleatórias no teste
+}
+
+function generateRandomMacAddress(): string {
+  //Aqui vai o código de utilidade para geração de strings pseudo-aleatórias no teste
+}
+
+
+```
+
+#### Resultado do teste:
+
+
+
+
+### 3.4 - Fluxo dos testes
 
 #### 1. Desenvolvimento Inicial da Task  
 O desenvolvedor inicia a implementação da task seguindo o fluxo padrão de desenvolvimento.  
@@ -224,7 +317,7 @@ Após o sucesso no pipeline, a task é considerada pronta para ser implementada 
 - Toda a documentação do código, testes e critérios de aceitação é atualizada.  
 - A entrega é registrada para manter o rastreamento das mudanças realizadas.
 
-### 3.4 - O que fazer em caso de erros
+### 3.5 - O que fazer em caso de erros
 
 - **Caso um erro ocorra durante o desenvolvimento da dask**, antes do merge para a development for feito, o desenvolvedor deve já corrigir os erros, garantindo que a feature só seja colocada na development quando os testes unitários estiverem corretos
 - **Caso um erro em um teste ocorra por uma alteração especifica**, o desenvolvedor que fez essa alteração deverá verificar o que aconteceu que levou ao erro e realizar as devidas alterações.

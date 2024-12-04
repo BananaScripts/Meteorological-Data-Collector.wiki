@@ -193,7 +193,7 @@ Eles estão organizados na pasta `src/__tests__/integration`
 
 ### 3.2.2 - Quem deve fazer?
 
-Um desenvolvedor dedicado ou alguém com mais experiência na area de testes será encarregado para essa tarefa, seguindo como base os critérios de aceitação das features definidos para a tarefa
+Um desenvolvedor dedicado a fazer os testes ou alguém com mais experiência na area de testes será encarregado para essa tarefa, seguindo como base os critérios de aceitação das features definidos para a tarefa
 
 ### 3.3 - Exemplo de teste de integração
 
@@ -282,10 +282,6 @@ function generateRandomMacAddress(): string {
 
 
 ```
-
-#### Resultado do teste:
-
-
 
 
 ### 3.4 - Fluxo dos testes

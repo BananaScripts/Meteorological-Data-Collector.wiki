@@ -197,7 +197,7 @@ Um desenvolvedor dedicado ou alguém com mais experiência na area de testes ser
 
 ### 3.3 - Exemplo de teste de integração
 
-Para ser utilizado de referência e exemplo de funcionamento, segue o teste de integração responsável pelo funcionamento das estações no backend, realizando uma ordem de funções, onde é criado uma estação, ela é visualizada por meio da função, atualizada, visualizada novamente e por fim apagada, para que depois seja verificado se realmente foi deletado. O código tem o objetivo de garantir que, mesmo com mudanças futuras, todos esses passos necessários para o funcionamento das estações permaneça funcional
+Para ser utilizado de referência e exemplo de funcionamento, segue o teste de integração responsável pelo funcionamento das estações no backend, realizando uma ordem de funções, onde é criado uma estação, ela é cadastrada por meio de uma chamada, verificada novamente, atualiza-la então deleta-la, onde antes de cada passo é verificado se a estação foi criada e recebeu as devidas atualizações. O código tem o objetivo de garantir que, mesmo com mudanças futuras, todos esses passos necessários para o funcionamento das estações permaneça funcional
 
 ```typescript
 
